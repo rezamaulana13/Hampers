@@ -15,7 +15,7 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -45,6 +45,8 @@
       --warm-white: #FCF9F5;
       --shadow-gold: rgba(201, 168, 76, 0.3);
       --default-color: #55524d;
+      --font-heading: 'Playfair Display', serif;
+      --font-body: 'Poppins', sans-serif;
     }
 
     /* ---------- Reset & Base ---------- */
@@ -59,7 +61,7 @@
     }
 
     body {
-      font-family: 'Roboto', sans-serif;
+      font-family: var(--font-body);
       color: var(--default-color);
       background: #FCF9F5;
       overflow-x: hidden;
@@ -68,6 +70,10 @@
     ::selection {
       background: var(--gold);
       color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
     }
 
     /* ---------- Premium Scrollbar ---------- */
@@ -86,69 +92,156 @@
       background: var(--gold-dark);
     }
 
-    /* ---------- Header ---------- */
-    .header {
-      background: rgba(42, 36, 32, 0.95) !important;
-      backdrop-filter: blur(10px);
-      padding: 12px 0 !important;
-      border-bottom: 1px solid rgba(201,168,76,0.1);
+    /* ---------- Header / Navbar ---------- */
+    #header {
+      background:
+        linear-gradient(135deg, rgba(26, 22, 20, 0.72) 0%, rgba(42, 36, 32, 0.55) 100%),
+        url('assets/img/index/Background.webp') center center / cover no-repeat;
+      box-shadow: 0 2px 25px rgba(0, 0, 0, 0.18);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.2);
     }
 
-    .header .sitename {
-      font-size: 26px;
+    #header .sitename {
+      color: #FFFFFF;
+      font-family: var(--font-heading);
       font-weight: 700;
-      font-family: 'Cormorant Garamond', serif;
-      background: var(--gold-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      letter-spacing: 2px;
-    }
-
-    .header .btn-getstarted {
-      background: var(--gold-gradient);
-      color: #fff;
-      padding: 10px 28px;
-      border-radius: 50px;
-      font-size: 13px;
-      font-weight: 600;
-      text-transform: uppercase;
+      font-size: 28px;
       letter-spacing: 1px;
-      transition: all 0.4s ease;
-      box-shadow: 0 4px 20px rgba(201,168,76,0.2);
-      border: none;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
     }
 
-    .header .btn-getstarted:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 30px rgba(201,168,76,0.3);
-      color: #fff;
-    }
-
-    /* ---------- Navigation ---------- */
-    .navmenu ul {
+    #header .navmenu ul {
+      display: flex;
+      align-items: center;
+      list-style: none;
       margin: 0;
       padding: 0;
-      display: flex;
-      list-style: none;
-      gap: 5px;
     }
 
-    .navmenu ul li a {
-      color: rgba(255,255,255,0.7) !important;
-      padding: 8px 20px !important;
-      font-size: 14px;
+    #header .navmenu ul li a {
+      color: #FFFFFF;
+      font-family: var(--font-body);
       font-weight: 500;
-      font-family: 'Poppins', sans-serif;
-      border-radius: 50px;
-      transition: all 0.3s ease;
+      font-size: 17px;
+      padding: 10px 18px;
+      transition: color 0.3s ease;
+      text-decoration: none;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
     }
 
-    .navmenu ul li a:hover,
-    .navmenu ul li a.active {
-      color: #fff !important;
-      background: var(--gold-gradient) !important;
-      box-shadow: 0 4px 15px rgba(201,168,76,0.2);
+    #header .navmenu ul li a:hover,
+    #header .navmenu ul li a.active {
+      color: var(--gold-light);
+    }
+
+    #header .btn-getstarted {
+      background: var(--gold-gradient);
+      color: #fff;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 15px;
+      padding: 11px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+
+    #header .mobile-nav-toggle {
+      color: #FFFFFF;
+      font-size: 28px;
+      cursor: pointer;
+      display: none;
+    }
+
+    /* ---------- Mobile Navigation Fix ---------- */
+    @media (max-width: 1199px) {
+      #header .mobile-nav-toggle {
+        display: block;
+      }
+
+      #header .navmenu ul {
+        display: none !important;
+        background:
+          linear-gradient(135deg, rgba(26, 22, 20, 0.95) 0%, rgba(42, 36, 32, 0.92) 100%),
+          url('assets/img/index/Background.webp') center center / cover no-repeat !important;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+        border-radius: 12px;
+        border: 1px solid rgba(201, 168, 76, 0.15);
+        padding: 10px 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        left: 0 !important;
+        right: 0 !important;
+        inset: 70px 15px 20px 15px !important;
+        position: fixed !important;
+        z-index: 9998 !important;
+        overflow-y: auto !important;
+      }
+
+      #header .navmenu ul li {
+        width: 100%;
+      }
+
+      #header .navmenu ul li a {
+        color: #FFFFFF !important;
+        font-size: 16px;
+        padding: 12px 24px !important;
+        width: 100%;
+        text-align: left;
+        border-radius: 0;
+      }
+
+      #header .navmenu ul li a:hover,
+      #header .navmenu ul li a.active {
+        color: var(--gold-light) !important;
+        background: rgba(201, 168, 76, 0.12) !important;
+      }
+
+      #header .btn-getstarted {
+        display: none !important;
+      }
+
+      .mobile-nav-active #header .navmenu ul {
+        display: block !important;
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        width: 100% !important;
+        height: 100vh !important;
+        background:
+          linear-gradient(135deg, rgba(26, 22, 20, 0.97) 0%, rgba(42, 36, 32, 0.95) 100%),
+          url('assets/img/index/Background.webp') center center / cover no-repeat !important;
+        border-radius: 0 !important;
+        padding: 80px 20px 30px !important;
+        margin: 0 !important;
+        overflow-y: auto !important;
+        z-index: 9998 !important;
+      }
+
+      .mobile-nav-active #header .navmenu ul li a {
+        font-size: 18px;
+        padding: 14px 24px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .mobile-nav-active #header .mobile-nav-toggle {
+        position: fixed;
+        top: 18px;
+        right: 18px;
+        z-index: 9999;
+        color: #fff !important;
+        font-size: 28px;
+      }
+
+      .mobile-nav-active #header .logo {
+        z-index: 9999;
+        position: relative;
+      }
+
+      .mobile-nav-active {
+        overflow: hidden !important;
+      }
     }
 
     /* ---------- Page Title / Hero ---------- */
@@ -181,7 +274,7 @@
       font-size: 52px;
       font-weight: 700;
       color: #fff;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
       margin-bottom: 15px;
       text-shadow: 0 2px 30px rgba(0,0,0,0.3);
     }
@@ -200,7 +293,7 @@
       color: rgba(255,255,255,0.85);
       font-size: 20px;
       font-weight: 300;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-body);
       margin-bottom: 20px;
     }
 
@@ -273,7 +366,7 @@
 
     .blog-posts .post-img img {
       width: 100%;
-      height: 220px;
+      height: 260px;
       object-fit: cover;
       transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     }
@@ -288,42 +381,43 @@
       left: 15px;
       background: var(--gold-gradient);
       color: #fff;
-      padding: 5px 18px;
+      padding: 6px 20px;
       border-radius: 50px;
-      font-size: 11px;
+      font-size: 13px;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 1px;
       box-shadow: 0 4px 15px rgba(201,168,76,0.3);
+      font-family: var(--font-body);
     }
 
     .blog-posts .post-body {
-      padding: 22px 25px 25px;
+      padding: 26px 28px 28px;
       flex: 1;
       display: flex;
       flex-direction: column;
     }
 
     .blog-posts .post-category {
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 500;
       color: var(--gold);
       text-transform: uppercase;
       letter-spacing: 1.5px;
-      margin-bottom: 8px;
-      font-family: 'Poppins', sans-serif;
+      margin-bottom: 10px;
+      font-family: var(--font-body);
     }
 
     .blog-posts .post-category i {
-      margin-right: 5px;
-      font-size: 10px;
+      margin-right: 6px;
+      font-size: 11px;
     }
 
     .blog-posts .title {
-      font-size: 19px;
+      font-size: 24px;
       font-weight: 700;
-      margin: 0 0 12px 0;
-      font-family: 'Playfair Display', serif;
+      margin: 0 0 14px 0;
+      font-family: var(--font-heading);
       line-height: 1.3;
     }
 
@@ -338,26 +432,35 @@
     }
 
     .blog-posts .post-excerpt {
-      font-size: 14px;
-      line-height: 1.7;
+      font-size: 16px;
+      line-height: 1.8;
       color: var(--default-color);
-      font-weight: 300;
-      margin-bottom: 18px;
+      font-weight: 400;
+      margin-bottom: 20px;
       flex: 1;
+      font-family: var(--font-body);
     }
 
+    /* ----- POST META & TOMBOL BACA - DIPERBAIKI ----- */
     .blog-posts .post-meta-wrap {
-      padding-top: 15px;
+      padding-top: 18px;
       border-top: 1px solid rgba(201,168,76,0.06);
       display: flex;
       align-items: center;
-      gap: 14px;
+      justify-content: space-between;
       flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .blog-posts .post-author-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
     }
 
     .blog-posts .post-author-img {
-      width: 42px;
-      height: 42px;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid var(--gold);
@@ -368,44 +471,51 @@
     .blog-posts .post-author {
       font-weight: 600;
       margin-bottom: 2px;
-      font-size: 14px;
+      font-size: 16px;
       color: var(--charcoal);
+      font-family: var(--font-body);
     }
 
     .blog-posts .post-date {
-      font-size: 12px;
+      font-size: 14px;
       color: var(--default-color);
-      font-weight: 300;
+      font-weight: 400;
       margin-bottom: 0;
+      font-family: var(--font-body);
     }
 
     .blog-posts .post-date i {
       color: var(--gold);
       margin-right: 4px;
-      font-size: 12px;
+      font-size: 13px;
     }
 
+    /* TOMBOL BACA - LEBIH JELAS DAN TERLIHAT */
     .blog-posts .btn-read-more {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: transparent;
-      color: var(--gold-dark);
-      padding: 6px 0;
-      font-size: 12px;
-      font-weight: 500;
+      background: var(--gold-gradient);
+      color: #fff;
+      padding: 8px 20px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.5px;
       border: none;
       transition: all 0.3s ease;
       text-decoration: none;
-      margin-left: auto;
       flex-shrink: 0;
+      font-family: var(--font-body);
+      box-shadow: 0 4px 15px rgba(201,168,76,0.2);
     }
 
     .blog-posts .btn-read-more:hover {
-      color: var(--gold);
-      gap: 14px;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(201,168,76,0.35);
+      color: #fff;
+      gap: 12px;
     }
 
     .blog-posts .btn-read-more i {
@@ -430,14 +540,15 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      width: 44px;
-      height: 44px;
+      width: 50px;
+      height: 50px;
       border-radius: 50%;
       border: 1px solid rgba(201,168,76,0.1);
       transition: all 0.3s ease;
       text-decoration: none;
       font-weight: 500;
-      font-size: 14px;
+      font-size: 16px;
+      font-family: var(--font-body);
     }
 
     .blog-pagination li a:hover,
@@ -449,7 +560,7 @@
     }
 
     .blog-pagination li a i {
-      font-size: 16px;
+      font-size: 18px;
     }
 
     /* ---------- Call To Action ---------- */
@@ -478,20 +589,20 @@
       color: #fff;
       font-size: 36px;
       font-weight: 700;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
     }
 
     .call-to-action p {
       color: rgba(255,255,255,0.7);
       font-size: 18px;
-      font-weight: 300;
-      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-family: var(--font-body);
     }
 
     .call-to-action .cta-btn {
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       font-weight: 600;
-      font-size: 14px;
+      font-size: 15px;
       letter-spacing: 2px;
       display: inline-block;
       padding: 18px 50px;
@@ -528,7 +639,7 @@
       text-decoration: none;
     }
 
-    /* ---------- Footer ---------- */
+    /* ---------- Footer (SAMA DENGAN PRODUK) ---------- */
     .footer {
       background: linear-gradient(135deg, #1a1614 0%, #2A2420 100%);
       color: rgba(255,255,255,0.7);
@@ -547,33 +658,38 @@
     }
 
     .footer .sitename {
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 700;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-heading);
       background: var(--gold-gradient);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
-      letter-spacing: 2px;
+      letter-spacing: 1px;
     }
 
     .footer p {
-      font-weight: 300;
-      line-height: 1.9;
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 1.8;
+      font-family: var(--font-body);
+      text-align: left;
     }
 
     .footer h4 {
       color: #fff;
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 600;
       margin-bottom: 20px;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
+      text-align: left;
     }
 
     .footer .footer-links ul {
       list-style: none;
       padding: 0;
       margin: 0;
+      text-align: left;
     }
 
     .footer .footer-links ul li {
@@ -583,12 +699,22 @@
     .footer .footer-links ul a {
       color: rgba(255,255,255,0.5);
       transition: all 0.4s ease;
-      font-weight: 300;
+      font-weight: 400;
+      font-size: 15px;
+      font-family: var(--font-body);
+      text-align: left;
+      text-decoration: none;
     }
 
     .footer .footer-links ul a:hover {
       color: var(--gold);
       padding-left: 8px;
+    }
+
+    .footer .social-links {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-start;
     }
 
     .footer .social-links a {
@@ -612,9 +738,22 @@
       border-color: transparent;
     }
 
+    .footer .footer-contact {
+      text-align: left;
+    }
+
+    .footer .footer-contact p {
+      font-size: 15px;
+      margin-bottom: 5px;
+      font-family: var(--font-body);
+      text-align: left;
+    }
+
     .footer .footer-contact a {
       color: rgba(255,255,255,0.5);
       transition: color 0.4s ease;
+      font-size: 15px;
+      font-family: var(--font-body);
       text-decoration: none;
     }
 
@@ -625,8 +764,38 @@
     .footer .copyright {
       padding-top: 30px;
       border-top: 1px solid rgba(255,255,255,0.04);
-      font-weight: 300;
+      font-weight: 400;
       font-size: 14px;
+      font-family: var(--font-body);
+      text-align: center;
+    }
+
+    .footer .copyright .sitename {
+      font-size: 15px;
+    }
+
+    /* ---------- Footer Responsive ---------- */
+    @media (max-width: 768px) {
+      .footer .footer-about { text-align: center; }
+      .footer .footer-about p { text-align: center; }
+      .footer .footer-links ul { text-align: center; }
+      .footer .footer-links ul a { text-align: center; display: block; }
+      .footer .social-links { justify-content: center; }
+      .footer .footer-contact { text-align: center; margin-top: 20px; }
+      .footer .footer-contact p { text-align: center; }
+      .footer h4 { text-align: center; }
+    }
+
+    @media (max-width: 576px) {
+      .footer .sitename { font-size: 22px; }
+      .footer .footer-about { text-align: center; }
+      .footer .footer-about p { text-align: center; }
+      .footer .footer-links ul { text-align: center; }
+      .footer .footer-links ul a { text-align: center; display: block; }
+      .footer .social-links { justify-content: center; }
+      .footer .footer-contact { text-align: center; }
+      .footer .footer-contact p { text-align: center; }
+      .footer h4 { text-align: center; }
     }
 
     /* ---------- Floating WhatsApp ---------- */
@@ -715,6 +884,8 @@
     @media (max-width: 992px) {
       .page-title h1 { font-size: 40px; }
       .call-to-action h3 { font-size: 30px; }
+      .blog-posts .post-img img { height: 220px; }
+      .blog-posts .title { font-size: 22px; }
     }
 
     @media (max-width: 768px) {
@@ -722,25 +893,37 @@
       .page-title h1 { font-size: 32px; }
       .page-title p { font-size: 17px; }
       .call-to-action h3 { font-size: 24px; }
-      .call-to-action .cta-btn { padding: 14px 35px; font-size: 12px; }
-      .blog-posts .post-img img { height: 180px; }
-      .blog-posts .title { font-size: 17px; }
-      .blog-posts .post-body { padding: 18px 18px 20px; }
+      .call-to-action .cta-btn { padding: 14px 35px; font-size: 13px; }
+      .blog-posts .post-img img { height: 200px; }
+      .blog-posts .title { font-size: 20px; }
+      .blog-posts .post-body { padding: 20px 20px 22px; }
+      .blog-posts .post-excerpt { font-size: 15px; }
+      .blog-posts .post-category { font-size: 13px; }
+      .blog-posts .btn-read-more { padding: 6px 16px; font-size: 12px; }
       .wa-float { width: 50px; height: 50px; font-size: 24px; bottom: 20px; right: 20px; }
       .scroll-top { width: 40px; height: 40px; right: 20px; }
       .scroll-top i { font-size: 20px; }
+      .blog-pagination li a { width: 42px; height: 42px; font-size: 14px; }
     }
 
     @media (max-width: 576px) {
       .page-title h1 { font-size: 26px; }
       .page-title p { font-size: 15px; }
-      .blog-posts .post-img img { height: 160px; }
-      .blog-posts .title { font-size: 16px; }
-      .blog-posts .post-body { padding: 15px 15px 18px; }
-      .blog-posts .post-excerpt { font-size: 13px; }
-      .call-to-action .cta-btn { padding: 12px 28px; font-size: 11px; }
-      .footer .sitename { font-size: 22px; }
-      .blog-pagination li a { width: 36px; height: 36px; font-size: 12px; }
+      .blog-posts .post-img img { height: 180px; }
+      .blog-posts .title { font-size: 18px; }
+      .blog-posts .post-body { padding: 16px 16px 20px; }
+      .blog-posts .post-excerpt { font-size: 14px; }
+      .blog-posts .post-category { font-size: 12px; }
+      .blog-posts .post-author { font-size: 14px; }
+      .blog-posts .post-date { font-size: 13px; }
+      .blog-posts .btn-read-more { padding: 5px 14px; font-size: 11px; }
+      .blog-posts .post-meta-wrap { flex-direction: column; align-items: stretch; }
+      .blog-posts .post-author-group { justify-content: center; }
+      .blog-posts .btn-read-more { justify-content: center; }
+      .call-to-action .cta-btn { padding: 12px 28px; font-size: 12px; }
+      .blog-pagination li a { width: 38px; height: 38px; font-size: 13px; }
+      .footer p { font-size: 14px; }
+      .footer .footer-links ul a { font-size: 14px; }
     }
   </style>
 </head>
@@ -790,7 +973,9 @@
       <div class="container">
         <div class="row gy-4">
 
-          <!-- Post 1 -->
+          <!-- ================================================ -->
+          <!-- POST 1 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -800,16 +985,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Tips &amp; Panduan</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=5-tips-memilih-hampers">5 Tips Memilih Hampers yang Berkesan untuk Klien</a>
+                  <a href="blog-detail-5-tips-memilih-hampers.html">5 Tips Memilih Hampers yang Berkesan untuk Klien</a>
                 </h2>
                 <p class="post-excerpt">Memilih hampers untuk klien bukan sekadar memberi hadiah, tapi juga membangun hubungan bisnis yang lebih erat...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=RK&font=raleway" alt="Rania Kusuma" class="post-author-img">
-                  <div>
-                    <p class="post-author">Rania Kusuma</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 12 Jan 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 12 Jan 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=5-tips-memilih-hampers" class="btn-read-more">
+                  <a href="blog-detail-5-tips-memilih-hampers.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -817,7 +1004,9 @@
             </article>
           </div>
 
-          <!-- Post 2 -->
+          <!-- ================================================ -->
+          <!-- POST 2 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -827,16 +1016,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Corporate Gift</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=ide-corporate-gift-anti-mainstream">Ide Corporate Gift Anti Mainstream untuk Akhir Tahun</a>
+                  <a href="blog-detail-ide-corporate-gift-anti-mainstream.html">Ide Corporate Gift Anti Mainstream untuk Akhir Tahun</a>
                 </h2>
                 <p class="post-excerpt">Tahun baru sebentar lagi! Saatnya memberikan corporate gift yang unik dan berkesan untuk klien dan mitra bisnis...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=FN&font=raleway" alt="Fajar Nugroho" class="post-author-img">
-                  <div>
-                    <p class="post-author">Fajar Nugroho</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 28 Jan 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 28 Jan 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=ide-corporate-gift-anti-mainstream" class="btn-read-more">
+                  <a href="blog-detail-ide-corporate-gift-anti-mainstream.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -844,7 +1035,9 @@
             </article>
           </div>
 
-          <!-- Post 3 -->
+          <!-- ================================================ -->
+          <!-- POST 3 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -854,16 +1047,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Souvenir Kantor</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=panduan-memilih-souvenir-kantor">Panduan Memilih Souvenir Kantor Sesuai Budget</a>
+                  <a href="blog-detail-panduan-memilih-souvenir-kantor.html">Panduan Memilih Souvenir Kantor Sesuai Budget</a>
                 </h2>
                 <p class="post-excerpt">Memilih souvenir kantor yang tepat dengan budget terbatas bukanlah hal yang sulit jika tahu caranya...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=SP&font=raleway" alt="Salsabila Putri" class="post-author-img">
-                  <div>
-                    <p class="post-author">Salsabila Putri</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 10 Feb 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 10 Feb 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=panduan-memilih-souvenir-kantor" class="btn-read-more">
+                  <a href="blog-detail-panduan-memilih-souvenir-kantor.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -871,7 +1066,9 @@
             </article>
           </div>
 
-          <!-- Post 4 -->
+          <!-- ================================================ -->
+          <!-- POST 4 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -881,16 +1078,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Seminar Kit</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=isi-seminar-kit-wajib">Isi Seminar Kit yang Wajib Ada agar Peserta Puas</a>
+                  <a href="blog-detail-isi-seminar-kit-wajib.html">Isi Seminar Kit yang Wajib Ada agar Peserta Puas</a>
                 </h2>
                 <p class="post-excerpt">Seminar kit yang baik akan meningkatkan kepuasan peserta dan meninggalkan kesan positif terhadap acara Anda...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=IR&font=raleway" alt="Iqbal Ramadhan" class="post-author-img">
-                  <div>
-                    <p class="post-author">Iqbal Ramadhan</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 22 Feb 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 22 Feb 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=isi-seminar-kit-wajib" class="btn-read-more">
+                  <a href="blog-detail-isi-seminar-kit-wajib.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -898,7 +1097,9 @@
             </article>
           </div>
 
-          <!-- Post 5 -->
+          <!-- ================================================ -->
+          <!-- POST 5 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -908,16 +1109,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Custom &amp; Branding</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=custom-packaging-penting">Kenapa Custom Packaging Penting untuk Brand Anda</a>
+                  <a href="blog-detail-custom-packaging-penting.html">Kenapa Custom Packaging Penting untuk Brand Anda</a>
                 </h2>
                 <p class="post-excerpt">Packaging adalah wajah pertama produk Anda. Custom packaging yang tepat bisa meningkatkan brand awareness secara signifikan...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=RK&font=raleway" alt="Rania Kusuma" class="post-author-img">
-                  <div>
-                    <p class="post-author">Rania Kusuma</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 5 Mar 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 5 Mar 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=custom-packaging-penting" class="btn-read-more">
+                  <a href="blog-detail-custom-packaging-penting.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -925,7 +1128,9 @@
             </article>
           </div>
 
-          <!-- Post 6 -->
+          <!-- ================================================ -->
+          <!-- POST 6 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -935,16 +1140,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Tips &amp; Panduan</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=menghitung-budget-hampers">Cara Menghitung Budget Hampers untuk Acara Kantor</a>
+                  <a href="blog-detail-menghitung-budget-hampers.html">Cara Menghitung Budget Hampers untuk Acara Kantor</a>
                 </h2>
                 <p class="post-excerpt">Merencanakan budget hampers untuk acara kantor membutuhkan perhitungan yang matang agar tetap efektif dan efisien...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=FN&font=raleway" alt="Fajar Nugroho" class="post-author-img">
-                  <div>
-                    <p class="post-author">Fajar Nugroho</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 18 Mar 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 18 Mar 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=menghitung-budget-hampers" class="btn-read-more">
+                  <a href="blog-detail-menghitung-budget-hampers.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -952,7 +1159,9 @@
             </article>
           </div>
 
-          <!-- Post 7 -->
+          <!-- ================================================ -->
+          <!-- POST 7 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -962,16 +1171,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Hampers Lebaran</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=inspirasi-hampers-lebaran">Inspirasi Hampers Lebaran yang Elegan dan Berkesan</a>
+                  <a href="blog-detail-inspirasi-hampers-lebaran.html">Inspirasi Hampers Lebaran yang Elegan dan Berkesan</a>
                 </h2>
                 <p class="post-excerpt">Momen lebaran adalah waktu yang tepat untuk berbagi kebahagiaan. Hampers lebaran yang elegan akan membuat hadiah Anda lebih istimewa...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=SP&font=raleway" alt="Salsabila Putri" class="post-author-img">
-                  <div>
-                    <p class="post-author">Salsabila Putri</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 25 Mar 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 25 Mar 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=inspirasi-hampers-lebaran" class="btn-read-more">
+                  <a href="blog-detail-inspirasi-hampers-lebaran.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -979,7 +1190,9 @@
             </article>
           </div>
 
-          <!-- Post 8 -->
+          <!-- ================================================ -->
+          <!-- POST 8 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -989,16 +1202,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Hampers Natal</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=tips-memilih-hampers-natal">Tips Memilih Hampers Natal untuk Keluarga dan Kolega</a>
+                  <a href="blog-detail-tips-memilih-hampers-natal.html">Tips Memilih Hampers Natal untuk Keluarga dan Kolega</a>
                 </h2>
                 <p class="post-excerpt">Natal adalah momen berbagi kasih. Pilih hampers Natal yang tepat untuk keluarga dan kolega dengan tips berikut...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=IR&font=raleway" alt="Iqbal Ramadhan" class="post-author-img">
-                  <div>
-                    <p class="post-author">Iqbal Ramadhan</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 2 Apr 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 2 Apr 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=tips-memilih-hampers-natal" class="btn-read-more">
+                  <a href="blog-detail-tips-memilih-hampers-natal.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -1006,7 +1221,9 @@
             </article>
           </div>
 
-          <!-- Post 9 -->
+          <!-- ================================================ -->
+          <!-- POST 9 -->
+          <!-- ================================================ -->
           <div class="col-lg-4 col-md-6">
             <article>
               <div class="post-img">
@@ -1016,16 +1233,18 @@
               <div class="post-body">
                 <div class="post-category"><i class="bi bi-tag"></i> Hampers Tahun Baru</div>
                 <h2 class="title">
-                  <a href="blog-details.html?id=ide-gift-tahun-baru">Ide Gift Tahun Baru yang Unik dan Bermakna</a>
+                  <a href="blog-detail-ide-gift-tahun-baru.html">Ide Gift Tahun Baru yang Unik dan Bermakna</a>
                 </h2>
                 <p class="post-excerpt">Tahun baru adalah awal yang baru. Berikan gift yang unik dan bermakna untuk orang-orang terdekat Anda...</p>
                 <div class="post-meta-wrap">
-                  <img src="https://placehold.co/42x42/2b2622/ffffff?text=RK&font=raleway" alt="Rania Kusuma" class="post-author-img">
-                  <div>
-                    <p class="post-author">Rania Kusuma</p>
-                    <p class="post-date"><i class="bi bi-calendar3"></i> 10 Apr 2026</p>
+                  <div class="post-author-group">
+                    <img src="https://placehold.co/48x48/2b2622/ffffff?text=RM&font=raleway" alt="Reza Maulana N" class="post-author-img">
+                    <div>
+                      <p class="post-author">Reza Maulana N</p>
+                      <p class="post-date"><i class="bi bi-calendar3"></i> 10 Apr 2026</p>
+                    </div>
                   </div>
-                  <a href="blog-details.html?id=ide-gift-tahun-baru" class="btn-read-more">
+                  <a href="blog-detail-ide-gift-tahun-baru.html" class="btn-read-more">
                     Baca <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -1099,26 +1318,24 @@
         <div class="col-lg-2 col-md-3 footer-links">
           <h4>Kategori Produk</h4>
           <ul>
-            <li><a href="produk.html#souvenir-kantor">Souvenir Kantor</a></li>
-            <li><a href="produk.html#souvenir-custom">Souvenir Custom</a></li>
-            <li><a href="produk.html#merchandise-kantor">Merchandise Kantor</a></li>
-            <li><a href="produk.html#seminar-kit">Seminar Kit</a></li>
-            <li><a href="produk.html#corporate-gift">Corporate Gift</a></li>
+            <li><a href="produk.html#lebaran">Hampers Lebaran</a></li>
+            <li><a href="produk.html#natal">Hampers Natal</a></li>
+            <li><a href="produk.html#tahunbaru">Hampers Tahun Baru</a></li>
+            <li><a href="produk.html#souvenir">Souvenir &amp; Merchandise</a></li>
+            <li><a href="produk.html#corporate">Corporate Gift</a></li>
           </ul>
         </div>
 
-        <div class="col-lg-4 col-md-6 footer-contact text-center text-md-start">
+        <div class="col-lg-4 col-md-6 footer-contact">
           <h4>Hubungi Kami</h4>
-          <p>Jl. Contoh Alamat No. 88, Jakarta</p>
-          <p class="mt-3"><strong>WhatsApp:</strong> <a href="https://wa.me/6288989643555" target="_blank" rel="noopener">+6288989643555</a></p>
-          <p><strong>Email:</strong> <a href="mailto:hello@ghampers.id">hello@ghampers.id</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/6288989643555" target="_blank" rel="noopener">+6288989643555</a></p>
         </div>
 
       </div>
     </div>
 
-    <div class="container copyright text-center mt-4">
-      <p>© <span>2026</span> <strong class="px-1 sitename">GHampers</strong> <span>All Rights Reserved</span></p>
+    <div class="container copyright text-center mt-4" style="text-align: center !important;">
+      <p style="text-align: center !important; margin: 0 auto;">© <span>2026</span> <strong class="px-1 sitename">GHampers</strong> <span>All Rights Reserved</span></p>
     </div>
 
   </footer>

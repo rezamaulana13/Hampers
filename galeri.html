@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Galeri Produk - GHampers | Hampers &amp; Corporate Gift</title>
+  <title>Galeri - GHampers | Hampers &amp; Corporate Gift</title>
   <meta name="description" content="Lihat galeri hasil produksi hampers, souvenir, dan corporate gift dari GHampers berdasarkan kategori.">
   <meta name="keywords" content="hampers, souvenir kantor, corporate gift, seminar kit, merchandise custom, galeri hampers">
 
@@ -15,7 +15,7 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -31,6 +31,7 @@
   <style>
     /* ======================================================
        GHAMPERS PREMIUM STYLES - Galeri Page
+       (Disamakan dengan Produk, Blog, dll)
        ====================================================== */
 
     /* ---------- Premium Variables ---------- */
@@ -45,6 +46,8 @@
       --warm-white: #FCF9F5;
       --shadow-gold: rgba(201, 168, 76, 0.3);
       --default-color: #55524d;
+      --font-heading: 'Playfair Display', serif;
+      --font-body: 'Poppins', sans-serif;
     }
 
     /* ---------- Reset & Base ---------- */
@@ -59,7 +62,7 @@
     }
 
     body {
-      font-family: 'Roboto', sans-serif;
+      font-family: var(--font-body);
       color: var(--default-color);
       background: #FCF9F5;
       overflow-x: hidden;
@@ -68,6 +71,10 @@
     ::selection {
       background: var(--gold);
       color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
     }
 
     /* ---------- Premium Scrollbar ---------- */
@@ -86,69 +93,156 @@
       background: var(--gold-dark);
     }
 
-    /* ---------- Header ---------- */
-    .header {
-      background: rgba(42, 36, 32, 0.95) !important;
-      backdrop-filter: blur(10px);
-      padding: 12px 0 !important;
-      border-bottom: 1px solid rgba(201,168,76,0.1);
+    /* ---------- Header / Navbar (SAMA DENGAN PRODUK & BLOG) ---------- */
+    #header {
+      background:
+        linear-gradient(135deg, rgba(26, 22, 20, 0.72) 0%, rgba(42, 36, 32, 0.55) 100%),
+        url('assets/img/index/Background.webp') center center / cover no-repeat;
+      box-shadow: 0 2px 25px rgba(0, 0, 0, 0.18);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.2);
     }
 
-    .header .sitename {
-      font-size: 26px;
+    #header .sitename {
+      color: #FFFFFF;
+      font-family: var(--font-heading);
       font-weight: 700;
-      font-family: 'Cormorant Garamond', serif;
-      background: var(--gold-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      letter-spacing: 2px;
-    }
-
-    .header .btn-getstarted {
-      background: var(--gold-gradient);
-      color: #fff;
-      padding: 10px 28px;
-      border-radius: 50px;
-      font-size: 13px;
-      font-weight: 600;
-      text-transform: uppercase;
+      font-size: 28px;
       letter-spacing: 1px;
-      transition: all 0.4s ease;
-      box-shadow: 0 4px 20px rgba(201,168,76,0.2);
-      border: none;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
     }
 
-    .header .btn-getstarted:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 30px rgba(201,168,76,0.3);
-      color: #fff;
-    }
-
-    /* ---------- Navigation ---------- */
-    .navmenu ul {
+    #header .navmenu ul {
+      display: flex;
+      align-items: center;
+      list-style: none;
       margin: 0;
       padding: 0;
-      display: flex;
-      list-style: none;
-      gap: 5px;
     }
 
-    .navmenu ul li a {
-      color: rgba(255,255,255,0.7) !important;
-      padding: 8px 20px !important;
-      font-size: 14px;
+    #header .navmenu ul li a {
+      color: #FFFFFF;
+      font-family: var(--font-body);
       font-weight: 500;
-      font-family: 'Poppins', sans-serif;
-      border-radius: 50px;
-      transition: all 0.3s ease;
+      font-size: 17px;
+      padding: 10px 18px;
+      transition: color 0.3s ease;
+      text-decoration: none;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
     }
 
-    .navmenu ul li a:hover,
-    .navmenu ul li a.active {
-      color: #fff !important;
-      background: var(--gold-gradient) !important;
-      box-shadow: 0 4px 15px rgba(201,168,76,0.2);
+    #header .navmenu ul li a:hover,
+    #header .navmenu ul li a.active {
+      color: var(--gold-light);
+    }
+
+    #header .btn-getstarted {
+      background: var(--gold-gradient);
+      color: #fff;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 15px;
+      padding: 11px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+
+    #header .mobile-nav-toggle {
+      color: #FFFFFF;
+      font-size: 28px;
+      cursor: pointer;
+      display: none;
+    }
+
+    /* ---------- Mobile Navigation Fix ---------- */
+    @media (max-width: 1199px) {
+      #header .mobile-nav-toggle {
+        display: block;
+      }
+
+      #header .navmenu ul {
+        display: none !important;
+        background:
+          linear-gradient(135deg, rgba(26, 22, 20, 0.95) 0%, rgba(42, 36, 32, 0.92) 100%),
+          url('assets/img/index/Background.webp') center center / cover no-repeat !important;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+        border-radius: 12px;
+        border: 1px solid rgba(201, 168, 76, 0.15);
+        padding: 10px 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        left: 0 !important;
+        right: 0 !important;
+        inset: 70px 15px 20px 15px !important;
+        position: fixed !important;
+        z-index: 9998 !important;
+        overflow-y: auto !important;
+      }
+
+      #header .navmenu ul li {
+        width: 100%;
+      }
+
+      #header .navmenu ul li a {
+        color: #FFFFFF !important;
+        font-size: 16px;
+        padding: 12px 24px !important;
+        width: 100%;
+        text-align: left;
+        border-radius: 0;
+      }
+
+      #header .navmenu ul li a:hover,
+      #header .navmenu ul li a.active {
+        color: var(--gold-light) !important;
+        background: rgba(201, 168, 76, 0.12) !important;
+      }
+
+      #header .btn-getstarted {
+        display: none !important;
+      }
+
+      .mobile-nav-active #header .navmenu ul {
+        display: block !important;
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        width: 100% !important;
+        height: 100vh !important;
+        background:
+          linear-gradient(135deg, rgba(26, 22, 20, 0.97) 0%, rgba(42, 36, 32, 0.95) 100%),
+          url('assets/img/index/Background.webp') center center / cover no-repeat !important;
+        border-radius: 0 !important;
+        padding: 80px 20px 30px !important;
+        margin: 0 !important;
+        overflow-y: auto !important;
+        z-index: 9998 !important;
+      }
+
+      .mobile-nav-active #header .navmenu ul li a {
+        font-size: 18px;
+        padding: 14px 24px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .mobile-nav-active #header .mobile-nav-toggle {
+        position: fixed;
+        top: 18px;
+        right: 18px;
+        z-index: 9999;
+        color: #fff !important;
+        font-size: 28px;
+      }
+
+      .mobile-nav-active #header .logo {
+        z-index: 9999;
+        position: relative;
+      }
+
+      .mobile-nav-active {
+        overflow: hidden !important;
+      }
     }
 
     /* ---------- Page Title / Hero ---------- */
@@ -181,7 +275,7 @@
       font-size: 52px;
       font-weight: 700;
       color: #fff;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
       margin-bottom: 15px;
       text-shadow: 0 2px 30px rgba(0,0,0,0.3);
     }
@@ -200,7 +294,7 @@
       color: rgba(255,255,255,0.85);
       font-size: 20px;
       font-weight: 300;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-body);
       margin-bottom: 20px;
     }
 
@@ -248,6 +342,7 @@
       padding: 60px 0 80px;
     }
 
+    /* ---------- Filter Buttons ---------- */
     .portfolio-filters {
       padding: 0;
       margin: 0 auto 40px auto;
@@ -268,7 +363,7 @@
       line-height: 1;
       border-radius: 50px;
       transition: all 0.4s ease;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       color: var(--default-color);
       background: #fff;
       border: 1px solid rgba(201,168,76,0.1);
@@ -284,16 +379,41 @@
       transform: translateY(-2px);
     }
 
+    @media (max-width: 768px) {
+      .portfolio-filters {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+      }
+      .portfolio-filters li {
+        display: block;
+        width: 100%;
+        padding: 12px 16px;
+        font-size: 14px;
+        text-align: center;
+        border-radius: 50px;
+      }
+    }
+
+    /* ---------- Gallery Items ---------- */
     .portfolio-item {
       position: relative;
       overflow: hidden;
       border-radius: 20px;
       box-shadow: 0 4px 25px rgba(0,0,0,0.04);
+      border: 1px solid rgba(201,168,76,0.06);
+      transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    .portfolio-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+      border-color: rgba(201,168,76,0.12);
     }
 
     .portfolio-item img {
       width: 100%;
-      height: 320px;
+      height: 300px;
       object-fit: cover;
       transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     }
@@ -313,7 +433,7 @@
       background: rgba(255,255,255,0.95);
       backdrop-filter: blur(15px);
       -webkit-backdrop-filter: blur(15px);
-      padding: 25px;
+      padding: 22px 25px;
       border-radius: 15px;
       border: 1px solid rgba(201,168,76,0.06);
     }
@@ -324,7 +444,7 @@
     }
 
     .portfolio-item .portfolio-info h4 {
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
       font-size: 18px;
       font-weight: 700;
       color: var(--charcoal);
@@ -337,28 +457,45 @@
       margin-bottom: 0;
       opacity: 0.6;
       font-weight: 300;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       letter-spacing: 0.5px;
     }
 
     .portfolio-item .portfolio-info .preview-link {
       position: absolute;
-      right: 20px;
-      top: 20px;
-      font-size: 20px;
+      right: 18px;
+      top: 18px;
+      font-size: 18px;
       background: var(--gold-gradient);
       color: #fff;
-      width: 42px;
-      height: 42px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       transition: all 0.4s ease;
+      text-decoration: none;
     }
 
     .portfolio-item .portfolio-info .preview-link:hover {
       transform: scale(1.1) rotate(90deg);
+      color: #fff;
+    }
+
+    /* ---------- Counter ---------- */
+    .galeri-counter {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 15px;
+      color: var(--default-color);
+      font-weight: 400;
+      font-family: var(--font-body);
+    }
+
+    .galeri-counter span {
+      color: var(--gold-dark);
+      font-weight: 600;
     }
 
     /* ---------- Call To Action ---------- */
@@ -387,20 +524,20 @@
       color: #fff;
       font-size: 36px;
       font-weight: 700;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
     }
 
     .call-to-action p {
       color: rgba(255,255,255,0.7);
       font-size: 18px;
-      font-weight: 300;
-      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-family: var(--font-body);
     }
 
     .call-to-action .cta-btn {
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       font-weight: 600;
-      font-size: 14px;
+      font-size: 15px;
       letter-spacing: 2px;
       display: inline-block;
       padding: 18px 50px;
@@ -437,7 +574,7 @@
       text-decoration: none;
     }
 
-    /* ---------- Footer ---------- */
+    /* ---------- Footer (SAMA DENGAN PRODUK & BLOG) ---------- */
     .footer {
       background: linear-gradient(135deg, #1a1614 0%, #2A2420 100%);
       color: rgba(255,255,255,0.7);
@@ -456,33 +593,38 @@
     }
 
     .footer .sitename {
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 700;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-heading);
       background: var(--gold-gradient);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
-      letter-spacing: 2px;
+      letter-spacing: 1px;
     }
 
     .footer p {
-      font-weight: 300;
-      line-height: 1.9;
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 1.8;
+      font-family: var(--font-body);
+      text-align: left;
     }
 
     .footer h4 {
       color: #fff;
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 600;
       margin-bottom: 20px;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
+      text-align: left;
     }
 
     .footer .footer-links ul {
       list-style: none;
       padding: 0;
       margin: 0;
+      text-align: left;
     }
 
     .footer .footer-links ul li {
@@ -492,12 +634,22 @@
     .footer .footer-links ul a {
       color: rgba(255,255,255,0.5);
       transition: all 0.4s ease;
-      font-weight: 300;
+      font-weight: 400;
+      font-size: 15px;
+      font-family: var(--font-body);
+      text-align: left;
+      text-decoration: none;
     }
 
     .footer .footer-links ul a:hover {
       color: var(--gold);
       padding-left: 8px;
+    }
+
+    .footer .social-links {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-start;
     }
 
     .footer .social-links a {
@@ -521,9 +673,22 @@
       border-color: transparent;
     }
 
+    .footer .footer-contact {
+      text-align: left;
+    }
+
+    .footer .footer-contact p {
+      font-size: 15px;
+      margin-bottom: 5px;
+      font-family: var(--font-body);
+      text-align: left;
+    }
+
     .footer .footer-contact a {
       color: rgba(255,255,255,0.5);
       transition: color 0.4s ease;
+      font-size: 15px;
+      font-family: var(--font-body);
       text-decoration: none;
     }
 
@@ -534,8 +699,38 @@
     .footer .copyright {
       padding-top: 30px;
       border-top: 1px solid rgba(255,255,255,0.04);
-      font-weight: 300;
+      font-weight: 400;
       font-size: 14px;
+      font-family: var(--font-body);
+      text-align: center;
+    }
+
+    .footer .copyright .sitename {
+      font-size: 15px;
+    }
+
+    /* ---------- Footer Responsive ---------- */
+    @media (max-width: 768px) {
+      .footer .footer-about { text-align: center; }
+      .footer .footer-about p { text-align: center; }
+      .footer .footer-links ul { text-align: center; }
+      .footer .footer-links ul a { text-align: center; display: block; }
+      .footer .social-links { justify-content: center; }
+      .footer .footer-contact { text-align: center; margin-top: 20px; }
+      .footer .footer-contact p { text-align: center; }
+      .footer h4 { text-align: center; }
+    }
+
+    @media (max-width: 576px) {
+      .footer .sitename { font-size: 22px; }
+      .footer .footer-about { text-align: center; }
+      .footer .footer-about p { text-align: center; }
+      .footer .footer-links ul { text-align: center; }
+      .footer .footer-links ul a { text-align: center; display: block; }
+      .footer .social-links { justify-content: center; }
+      .footer .footer-contact { text-align: center; }
+      .footer .footer-contact p { text-align: center; }
+      .footer h4 { text-align: center; }
     }
 
     /* ---------- Floating WhatsApp ---------- */
@@ -620,34 +815,11 @@
       text-decoration: none;
     }
 
-    /* ---------- Isotope Container Fix ---------- */
-    .isotope-container {
-      position: relative;
-    }
-
-    .isotope-item {
-      transition: all 0.4s ease;
-    }
-
-    /* ---------- Counter ---------- */
-    .galeri-counter {
-      text-align: center;
-      margin-bottom: 30px;
-      font-size: 14px;
-      color: var(--default-color);
-      font-weight: 300;
-    }
-
-    .galeri-counter span {
-      color: var(--gold);
-      font-weight: 600;
-    }
-
     /* ---------- Responsive ---------- */
     @media (max-width: 992px) {
       .page-title h1 { font-size: 40px; }
       .call-to-action h3 { font-size: 30px; }
-      .portfolio-item img { height: 280px; }
+      .portfolio-item img { height: 260px; }
     }
 
     @media (max-width: 768px) {
@@ -655,18 +827,11 @@
       .page-title h1 { font-size: 32px; }
       .page-title p { font-size: 17px; }
       .call-to-action h3 { font-size: 24px; }
-      .call-to-action .cta-btn { padding: 14px 35px; font-size: 12px; }
-      .portfolio-filters li { 
-        padding: 6px 16px; 
-        font-size: 12px; 
-      }
+      .call-to-action .cta-btn { padding: 14px 35px; font-size: 13px; }
       .portfolio-item img { height: 220px; }
-      .portfolio-item .portfolio-info { 
-        padding: 18px; 
-        bottom: -100%;
-      }
-      .portfolio-item:hover .portfolio-info { bottom: 15px; }
+      .portfolio-item .portfolio-info { padding: 18px; }
       .portfolio-item .portfolio-info h4 { font-size: 16px; }
+      .portfolio-item .portfolio-info p { font-size: 13px; }
       .wa-float { width: 50px; height: 50px; font-size: 24px; bottom: 20px; right: 20px; }
       .scroll-top { width: 40px; height: 40px; right: 20px; }
       .scroll-top i { font-size: 20px; }
@@ -676,10 +841,6 @@
       .page-title h1 { font-size: 26px; }
       .page-title p { font-size: 15px; }
       .portfolio-item img { height: 200px; }
-      .portfolio-filters li { 
-        padding: 5px 12px; 
-        font-size: 11px; 
-      }
       .portfolio-item .portfolio-info { 
         padding: 15px;
         left: 12px;
@@ -687,8 +848,9 @@
       }
       .portfolio-item .portfolio-info h4 { font-size: 15px; }
       .portfolio-item .portfolio-info p { font-size: 12px; }
-      .call-to-action .cta-btn { padding: 12px 28px; font-size: 11px; }
-      .footer .sitename { font-size: 22px; }
+      .call-to-action .cta-btn { padding: 12px 28px; font-size: 12px; }
+      .footer p { font-size: 14px; }
+      .footer .footer-links ul a { font-size: 14px; }
     }
   </style>
 </head>
@@ -739,7 +901,7 @@
         
         <!-- Counter -->
         <div class="galeri-counter" data-aos="fade-up">
-          Menampilkan <span id="totalItems">18</span> hasil karya hampers GHampers
+          Menampilkan <span id="totalItems">0</span> hasil karya hampers GHampers
         </div>
 
         <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
@@ -757,7 +919,7 @@
 
             <!-- ========== SOUVENIR CUSTOM ========== -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-souvenir-custom">
-              <img src="assets/img/produk/tamblercustom.webp" class="img-fluid" alt="Tumbler Custom Logo Perusahaan">
+              <img src="assets/img/produk/tamblercustom.webp" class="img-fluid" alt="Tumbler Custom Logo Perusahaan" loading="lazy">
               <div class="portfolio-info">
                 <h4>Tumbler Custom Logo</h4>
                 <p>Souvenir Custom</p>
@@ -766,7 +928,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-souvenir-custom">
-              <img src="assets/img/index/mug custom.webp" class="img-fluid" alt="Mug Custom Desain Acara">
+              <img src="assets/img/index/mug custom.webp" class="img-fluid" alt="Mug Custom Desain Acara" loading="lazy">
               <div class="portfolio-info">
                 <h4>Mug Custom Desain</h4>
                 <p>Souvenir Custom</p>
@@ -775,7 +937,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-souvenir-custom">
-              <img src="assets/img/produk/totebagcustom.webp" class="img-fluid" alt="Totebag Kanvas Sablon Logo">
+              <img src="assets/img/produk/totebagcustom.webp" class="img-fluid" alt="Totebag Kanvas Sablon Logo" loading="lazy">
               <div class="portfolio-info">
                 <h4>Totebag Kanvas</h4>
                 <p>Souvenir Custom</p>
@@ -784,7 +946,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-souvenir-custom">
-              <img src="assets/img/produk/gantungan.webp" class="img-fluid" alt="Gantungan Kunci Custom Bentuk">
+              <img src="assets/img/produk/gantungan.webp" class="img-fluid" alt="Gantungan Kunci Custom Bentuk" loading="lazy">
               <div class="portfolio-info">
                 <h4>Gantungan Kunci Custom</h4>
                 <p>Souvenir Custom</p>
@@ -794,7 +956,7 @@
 
             <!-- ========== MERCHANDISE KANTOR ========== -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-merchandise-kantor">
-              <img src="assets/img/produk/n.webp" class="img-fluid" alt="Notebook &amp; Pen Set Eksklusif">
+              <img src="assets/img/produk/n.webp" class="img-fluid" alt="Notebook &amp; Pen Set Eksklusif" loading="lazy">
               <div class="portfolio-info">
                 <h4>Notebook &amp; Pen Set</h4>
                 <p>Merchandise Kantor</p>
@@ -803,7 +965,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-merchandise-kantor">
-              <img src="assets/img/produk/polo.webp" class="img-fluid" alt="Polo Shirt Bordir Logo">
+              <img src="assets/img/produk/polo.webp" class="img-fluid" alt="Polo Shirt Bordir Logo" loading="lazy">
               <div class="portfolio-info">
                 <h4>Polo Shirt Bordir Logo</h4>
                 <p>Merchandise Kantor</p>
@@ -812,7 +974,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-merchandise-kantor">
-              <img src="assets/img/produk/jam.webp" class="img-fluid" alt="Jam Dinding Custom Kantor">
+              <img src="assets/img/produk/jam.webp" class="img-fluid" alt="Jam Dinding Custom Kantor" loading="lazy">
               <div class="portfolio-info">
                 <h4>Jam Dinding Custom</h4>
                 <p>Merchandise Kantor</p>
@@ -821,7 +983,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-merchandise-kantor">
-              <img src="assets/img/produk/payung.webp" class="img-fluid" alt="Payung Custom Cetak Logo">
+              <img src="assets/img/produk/payung.webp" class="img-fluid" alt="Payung Custom Cetak Logo" loading="lazy">
               <div class="portfolio-info">
                 <h4>Payung Custom Logo</h4>
                 <p>Merchandise Kantor</p>
@@ -831,7 +993,7 @@
 
             <!-- ========== CORPORATE GIFT ========== -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-corporate-gift">
-              <img src="assets/img/produk/kayu.webp" class="img-fluid" alt="Hampers Eksekutif Kayu">
+              <img src="assets/img/produk/kayu.webp" class="img-fluid" alt="Hampers Eksekutif Kayu" loading="lazy">
               <div class="portfolio-info">
                 <h4>Hampers Eksekutif Kayu</h4>
                 <p>Corporate Gift</p>
@@ -840,7 +1002,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-corporate-gift">
-              <img src="assets/img/produk/parcelHR.webp" class="img-fluid" alt="Parcel Hari Raya Korporat">
+              <img src="assets/img/produk/parcelHR.webp" class="img-fluid" alt="Parcel Hari Raya Korporat" loading="lazy">
               <div class="portfolio-info">
                 <h4>Parcel Hari Raya</h4>
                 <p>Corporate Gift</p>
@@ -849,7 +1011,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-corporate-gift">
-              <img src="assets/img/produk/apresiasi.webp" class="img-fluid" alt="Gift Set Apresiasi Karyawan">
+              <img src="assets/img/produk/apresiasi.webp" class="img-fluid" alt="Gift Set Apresiasi Karyawan" loading="lazy">
               <div class="portfolio-info">
                 <h4>Gift Apresiasi Karyawan</h4>
                 <p>Corporate Gift</p>
@@ -858,7 +1020,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-corporate-gift">
-              <img src="assets/img/produk/klien premium.webp" class="img-fluid" alt="Hampers Klien Premium">
+              <img src="assets/img/produk/klien premium.webp" class="img-fluid" alt="Hampers Klien Premium" loading="lazy">
               <div class="portfolio-info">
                 <h4>Hampers Klien Premium</h4>
                 <p>Corporate Gift</p>
@@ -868,7 +1030,7 @@
 
             <!-- ========== SEMINAR KIT ========== -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-seminar-kit">
-              <img src="assets/img/produk/seminarkit.webp" class="img-fluid" alt="Paket Seminar Lengkap">
+              <img src="assets/img/produk/seminarkit.webp" class="img-fluid" alt="Paket Seminar Lengkap" loading="lazy">
               <div class="portfolio-info">
                 <h4>Paket Seminar Lengkap</h4>
                 <p>Seminar Kit</p>
@@ -877,7 +1039,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-seminar-kit">
-              <img src="assets/img/produk/tas seminar.webp" class="img-fluid" alt="Tas Seminar Custom Logo">
+              <img src="assets/img/produk/tas seminar.webp" class="img-fluid" alt="Tas Seminar Custom Logo" loading="lazy">
               <div class="portfolio-info">
                 <h4>Tas Seminar Custom</h4>
                 <p>Seminar Kit</p>
@@ -886,7 +1048,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-seminar-kit">
-              <img src="assets/img/produk/id card.webp" class="img-fluid" alt="ID Card &amp; Lanyard Set">
+              <img src="assets/img/produk/id card.webp" class="img-fluid" alt="ID Card &amp; Lanyard Set" loading="lazy">
               <div class="portfolio-info">
                 <h4>ID Card &amp; Lanyard Set</h4>
                 <p>Seminar Kit</p>
@@ -896,7 +1058,7 @@
 
             <!-- ========== SOUVENIR KANTOR ========== -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-souvenir-kantor">
-              <img src="assets/img/produk/pin.webp" class="img-fluid" alt="Pin &amp; Lanyard Custom">
+              <img src="assets/img/produk/pin.webp" class="img-fluid" alt="Pin &amp; Lanyard Custom" loading="lazy">
               <div class="portfolio-info">
                 <h4>Pin &amp; Lanyard Custom</h4>
                 <p>Souvenir Kantor</p>
@@ -905,7 +1067,7 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-souvenir-kantor">
-              <img src="assets/img/produk/kalender.webp" class="img-fluid" alt="Kalender Meja Custom">
+              <img src="assets/img/produk/kalender.webp" class="img-fluid" alt="Kalender Meja Custom" loading="lazy">
               <div class="portfolio-info">
                 <h4>Kalender Meja Custom</h4>
                 <p>Souvenir Kantor</p>
@@ -914,11 +1076,11 @@
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-souvenir-kantor">
-              <img src="assets/img/produk/kue kering.webp" class="img-fluid" alt="Note Sticky Custom Logo">
+              <img src="assets/img/produk/kue kering.webp" class="img-fluid" alt="Kue Kering Custom" loading="lazy">
               <div class="portfolio-info">
                 <h4>Kue Kering Custom</h4>
-                <p>Kue Kering Lebaran</p>
-                <a href="assets/img/produk/kue kering.webp" title="Note Sticky Custom Logo" data-gallery="portfolio-gallery-full" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <p>Souvenir Kantor</p>
+                <a href="assets/img/produk/kue kering.webp" title="Kue Kering Custom" data-gallery="portfolio-gallery-full" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
               </div>
             </div>
 
@@ -974,26 +1136,24 @@
         <div class="col-lg-2 col-md-3 footer-links">
           <h4>Kategori Produk</h4>
           <ul>
-            <li><a href="produk.html#souvenir-kantor">Souvenir Kantor</a></li>
-            <li><a href="produk.html#souvenir-custom">Souvenir Custom</a></li>
-            <li><a href="produk.html#merchandise-kantor">Merchandise Kantor</a></li>
-            <li><a href="produk.html#seminar-kit">Seminar Kit</a></li>
-            <li><a href="produk.html#corporate-gift">Corporate Gift</a></li>
+            <li><a href="produk.html#lebaran">Hampers Lebaran</a></li>
+            <li><a href="produk.html#natal">Hampers Natal</a></li>
+            <li><a href="produk.html#tahunbaru">Hampers Tahun Baru</a></li>
+            <li><a href="produk.html#souvenir">Souvenir &amp; Merchandise</a></li>
+            <li><a href="produk.html#corporate">Corporate Gift</a></li>
           </ul>
         </div>
 
-        <div class="col-lg-4 col-md-6 footer-contact text-center text-md-start">
+        <div class="col-lg-4 col-md-6 footer-contact">
           <h4>Hubungi Kami</h4>
-          <p>Jl. Contoh Alamat No. 88, Jakarta</p>
-          <p class="mt-3"><strong>WhatsApp:</strong> <a href="https://wa.me/6288989643555" target="_blank" rel="noopener">+6288989643555</a></p>
-          <p><strong>Email:</strong> <a href="mailto:hello@ghampers.id">hello@ghampers.id</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/6288989643555" target="_blank" rel="noopener">+6288989643555</a></p>
         </div>
 
       </div>
     </div>
 
-    <div class="container copyright text-center mt-4">
-      <p>© <span>2026</span> <strong class="px-1 sitename">GHampers</strong> <span>All Rights Reserved</span></p>
+    <div class="container copyright text-center mt-4" style="text-align: center !important;">
+      <p style="text-align: center !important; margin: 0 auto;">© <span>2026</span> <strong class="px-1 sitename">GHampers</strong> <span>All Rights Reserved</span></p>
     </div>
 
   </footer>

@@ -5,8 +5,10 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Produk - GHampers | Hampers &amp; Corporate Gift</title>
-  <meta name="description" content="Jelajahi kategori produk GHampers: Hampers Lebaran, Hampers Natal, Hampers Tahun Baru, Souvenir Kantor, dan Corporate Gift.">
-  <meta name="keywords" content="hampers lebaran, hampers natal, hampers tahun baru, hampers idul fitri, christmas hampers, corporate gift">
+  <meta name="description"
+    content="Jelajahi kategori produk GHampers: Hampers Lebaran, Hampers Natal, Hampers Tahun Baru, Souvenir Kantor, dan Corporate Gift.">
+  <meta name="keywords"
+    content="hampers lebaran, hampers natal, hampers tahun baru, hampers idul fitri, christmas hampers, corporate gift">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -15,7 +17,9 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap"
+    rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -45,6 +49,8 @@
       --warm-white: #FCF9F5;
       --shadow-gold: rgba(201, 168, 76, 0.3);
       --default-color: #55524d;
+      --font-heading: 'Playfair Display', serif;
+      --font-body: 'Poppins', sans-serif;
     }
 
     /* ---------- Reset & Base ---------- */
@@ -59,7 +65,7 @@
     }
 
     body {
-      font-family: 'Roboto', sans-serif;
+      font-family: var(--font-body);
       color: var(--default-color);
       background: #FCF9F5;
       overflow-x: hidden;
@@ -70,93 +76,196 @@
       color: #fff;
     }
 
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: var(--font-heading);
+    }
+
     /* ---------- Premium Scrollbar ---------- */
     ::-webkit-scrollbar {
       width: 10px;
     }
+
     ::-webkit-scrollbar-track {
       background: var(--cream);
     }
+
     ::-webkit-scrollbar-thumb {
       background: var(--gold-gradient);
       border-radius: 10px;
       border: 2px solid var(--cream);
     }
+
     ::-webkit-scrollbar-thumb:hover {
       background: var(--gold-dark);
     }
 
-    /* ---------- Header ---------- */
-    .header {
-      background: rgba(42, 36, 32, 0.95) !important;
-      backdrop-filter: blur(10px);
-      padding: 12px 0 !important;
-      border-bottom: 1px solid rgba(201,168,76,0.1);
+    /* ---------- Header / Navbar ---------- */
+    #header {
+      background:
+        linear-gradient(135deg, rgba(26, 22, 20, 0.72) 0%, rgba(42, 36, 32, 0.55) 100%),
+        url('assets/img/index/Background.webp') center center / cover no-repeat;
+      box-shadow: 0 2px 25px rgba(0, 0, 0, 0.18);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.2);
     }
 
-    .header .sitename {
-      font-size: 26px;
+    #header .sitename {
+      color: #FFFFFF;
+      font-family: var(--font-heading);
       font-weight: 700;
-      font-family: 'Cormorant Garamond', serif;
-      background: var(--gold-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      letter-spacing: 2px;
-    }
-
-    .header .btn-getstarted {
-      background: var(--gold-gradient);
-      color: #fff;
-      padding: 10px 28px;
-      border-radius: 50px;
-      font-size: 13px;
-      font-weight: 600;
-      text-transform: uppercase;
+      font-size: 28px;
       letter-spacing: 1px;
-      transition: all 0.4s ease;
-      box-shadow: 0 4px 20px rgba(201,168,76,0.2);
-      border: none;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
     }
 
-    .header .btn-getstarted:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 30px rgba(201,168,76,0.3);
-      color: #fff;
-    }
-
-    /* ---------- Navigation ---------- */
-    .navmenu ul {
+    #header .navmenu ul {
+      display: flex;
+      align-items: center;
+      list-style: none;
       margin: 0;
       padding: 0;
-      display: flex;
-      list-style: none;
-      gap: 5px;
     }
 
-    .navmenu ul li a {
-      color: rgba(255,255,255,0.7) !important;
-      padding: 8px 20px !important;
-      font-size: 14px;
+    #header .navmenu ul li a {
+      color: #FFFFFF;
+      font-family: var(--font-body);
       font-weight: 500;
-      font-family: 'Poppins', sans-serif;
-      border-radius: 50px;
-      transition: all 0.3s ease;
+      font-size: 17px;
+      padding: 10px 18px;
+      transition: color 0.3s ease;
+      text-decoration: none;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
     }
 
-    .navmenu ul li a:hover,
-    .navmenu ul li a.active {
-      color: #fff !important;
-      background: var(--gold-gradient) !important;
-      box-shadow: 0 4px 15px rgba(201,168,76,0.2);
+    #header .navmenu ul li a:hover,
+    #header .navmenu ul li a.active {
+      color: var(--gold-light);
+    }
+
+    #header .btn-getstarted {
+      background: var(--gold-gradient);
+      color: #fff;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 15px;
+      padding: 11px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+
+    #header .mobile-nav-toggle {
+      color: #FFFFFF;
+      font-size: 28px;
+      cursor: pointer;
+      display: none;
+      /* Default: hidden on desktop */
+    }
+
+    /* ---------- Mobile Navigation Fix ---------- */
+    @media (max-width: 1199px) {
+      /* Tampilkan toggle button di mobile */
+      #header .mobile-nav-toggle {
+        display: block;
+      }
+
+      /* Sembunyikan menu ul secara default di mobile */
+      #header .navmenu ul {
+        display: none !important;
+        background:
+          linear-gradient(135deg, rgba(26, 22, 20, 0.95) 0%, rgba(42, 36, 32, 0.92) 100%),
+          url('assets/img/index/Background.webp') center center / cover no-repeat !important;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+        border-radius: 12px;
+        border: 1px solid rgba(201, 168, 76, 0.15);
+        padding: 10px 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        left: 0 !important;
+        right: 0 !important;
+        inset: 70px 15px 20px 15px !important;
+        position: fixed !important;
+        z-index: 9998 !important;
+        overflow-y: auto !important;
+      }
+
+      #header .navmenu ul li {
+        width: 100%;
+      }
+
+      #header .navmenu ul li a {
+        color: #FFFFFF !important;
+        font-size: 16px;
+        padding: 12px 24px !important;
+        width: 100%;
+        text-align: left;
+        border-radius: 0;
+      }
+
+      #header .navmenu ul li a:hover,
+      #header .navmenu ul li a.active {
+        color: var(--gold-light) !important;
+        background: rgba(201, 168, 76, 0.12) !important;
+      }
+
+      #header .btn-getstarted {
+        display: none !important;
+      }
+
+      /* Saat menu aktif (dibuka) */
+      .mobile-nav-active #header .navmenu ul {
+        display: block !important;
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        width: 100% !important;
+        height: 100vh !important;
+        background:
+          linear-gradient(135deg, rgba(26, 22, 20, 0.97) 0%, rgba(42, 36, 32, 0.95) 100%),
+          url('assets/img/index/Background.webp') center center / cover no-repeat !important;
+        border-radius: 0 !important;
+        padding: 80px 20px 30px !important;
+        margin: 0 !important;
+        overflow-y: auto !important;
+        z-index: 9998 !important;
+      }
+
+      .mobile-nav-active #header .navmenu ul li a {
+        font-size: 18px;
+        padding: 14px 24px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .mobile-nav-active #header .mobile-nav-toggle {
+        position: fixed;
+        top: 18px;
+        right: 18px;
+        z-index: 9999;
+        color: #fff !important;
+        font-size: 28px;
+      }
+
+      .mobile-nav-active #header .logo {
+        z-index: 9999;
+        position: relative;
+      }
+
+      .mobile-nav-active {
+        overflow: hidden !important;
+      }
     }
 
     /* ---------- Page Title / Hero ---------- */
     .page-title {
       padding: 160px 0 80px;
       position: relative;
-      background: 
-        linear-gradient(135deg, rgba(26,22,20,0.8) 0%, rgba(42,36,32,0.6) 100%),
+      background:
+        linear-gradient(135deg, rgba(26, 22, 20, 0.8) 0%, rgba(42, 36, 32, 0.6) 100%),
         url('assets/img/index/Background.webp') center center / cover no-repeat;
       text-align: center;
       overflow: hidden;
@@ -166,9 +275,9 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: 
-        radial-gradient(ellipse at 20% 50%, rgba(201,168,76,0.12) 0%, transparent 60%),
-        radial-gradient(ellipse at 80% 50%, rgba(201,168,76,0.08) 0%, transparent 60%);
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(201, 168, 76, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 50%, rgba(201, 168, 76, 0.08) 0%, transparent 60%);
       z-index: 1;
     }
 
@@ -181,9 +290,9 @@
       font-size: 52px;
       font-weight: 700;
       color: #fff;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
       margin-bottom: 15px;
-      text-shadow: 0 2px 30px rgba(0,0,0,0.3);
+      text-shadow: 0 2px 30px rgba(0, 0, 0, 0.3);
     }
 
     .page-title h1::after {
@@ -197,10 +306,10 @@
     }
 
     .page-title p {
-      color: rgba(255,255,255,0.85);
+      color: rgba(255, 255, 255, 0.85);
       font-size: 20px;
       font-weight: 300;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-body);
       margin-bottom: 20px;
     }
 
@@ -216,7 +325,7 @@
     }
 
     .page-title .breadcrumbs ol li {
-      color: rgba(255,255,255,0.6);
+      color: rgba(255, 255, 255, 0.6);
     }
 
     .page-title .breadcrumbs ol li+li {
@@ -227,7 +336,7 @@
       content: "/";
       display: inline-block;
       padding-right: 10px;
-      color: rgba(255,255,255,0.3);
+      color: rgba(255, 255, 255, 0.3);
     }
 
     .page-title .breadcrumbs ol li a {
@@ -255,7 +364,7 @@
     }
 
     .section-title h2 {
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 600;
       padding: 0;
       line-height: 1;
@@ -264,7 +373,7 @@
       text-transform: uppercase;
       color: var(--gold);
       position: relative;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
     }
 
     .section-title h2::before {
@@ -289,9 +398,9 @@
 
     .section-title p {
       margin: 0;
-      font-size: 38px;
+      font-size: 40px;
       font-weight: 700;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
       color: var(--charcoal);
       line-height: 1.15;
     }
@@ -318,7 +427,7 @@
     }
 
     .category-header h3 {
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
       font-size: 24px;
       font-weight: 700;
       color: var(--charcoal);
@@ -337,8 +446,9 @@
       border-radius: 50px;
       font-size: 11px;
       color: var(--default-color);
-      border: 1px solid rgba(201,168,76,0.1);
+      border: 1px solid rgba(201, 168, 76, 0.1);
       font-weight: 300;
+      font-family: var(--font-body);
     }
 
     .category-header .category-tags span i {
@@ -348,8 +458,8 @@
     }
 
     .category-header .category-tags .tag-primary {
-      background: rgba(201,168,76,0.1);
-      border-color: rgba(201,168,76,0.2);
+      background: rgba(201, 168, 76, 0.1);
+      border-color: rgba(201, 168, 76, 0.2);
       color: var(--gold-dark);
       font-weight: 500;
     }
@@ -375,10 +485,10 @@
       line-height: 1;
       border-radius: 50px;
       transition: all 0.4s ease;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       color: var(--default-color);
       background: #fff;
-      border: 1px solid rgba(201,168,76,0.1);
+      border: 1px solid rgba(201, 168, 76, 0.1);
       user-select: none;
     }
 
@@ -387,8 +497,27 @@
       color: #fff;
       background: var(--gold-gradient);
       border-color: transparent;
-      box-shadow: 0 4px 20px rgba(201,168,76,0.3);
+      box-shadow: 0 4px 20px rgba(201, 168, 76, 0.3);
       transform: translateY(-2px);
+    }
+
+    /* ---------- RESPONSIVE: HP Full Width ---------- */
+    @media (max-width: 768px) {
+      .portfolio-filters {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+      }
+
+      .portfolio-filters li {
+        display: block;
+        width: 100%;
+        padding: 12px 16px;
+        font-size: 14px;
+        text-align: center;
+        border-radius: 50px;
+      }
     }
 
     /* ---------- Product Items ---------- */
@@ -396,8 +525,8 @@
       background: #fff;
       border-radius: 20px;
       overflow: hidden;
-      box-shadow: 0 4px 25px rgba(0,0,0,0.04);
-      border: 1px solid rgba(201,168,76,0.06);
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.04);
+      border: 1px solid rgba(201, 168, 76, 0.06);
       transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       height: 100%;
       display: flex;
@@ -406,8 +535,8 @@
 
     .product-item:hover {
       transform: translateY(-10px);
-      box-shadow: 0 20px 70px rgba(0,0,0,0.06);
-      border-color: rgba(201,168,76,0.12);
+      box-shadow: 0 20px 70px rgba(0, 0, 0, 0.06);
+      border-color: rgba(201, 168, 76, 0.12);
     }
 
     .product-item .product-img-wrap {
@@ -445,7 +574,7 @@
       text-transform: uppercase;
       letter-spacing: 1.5px;
       margin-bottom: 8px;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
     }
 
     .product-item .product-cat i {
@@ -454,7 +583,7 @@
     }
 
     .product-item h4 {
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
       font-size: 19px;
       font-weight: 700;
       color: var(--charcoal);
@@ -466,9 +595,10 @@
       font-size: 14px;
       line-height: 1.7;
       color: var(--default-color);
-      font-weight: 300;
+      font-weight: 400;
       margin-bottom: 16px;
       flex: 1;
+      font-family: var(--font-body);
     }
 
     .product-item .product-features {
@@ -485,7 +615,8 @@
       font-size: 11px;
       color: var(--default-color);
       font-weight: 300;
-      border: 1px solid rgba(201,168,76,0.06);
+      border: 1px solid rgba(201, 168, 76, 0.06);
+      font-family: var(--font-body);
     }
 
     .product-item .product-actions {
@@ -508,10 +639,11 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
       transition: all 0.4s ease;
-      border: 2px solid rgba(201,168,76,0.2);
+      border: 2px solid rgba(201, 168, 76, 0.2);
       text-decoration: none;
       flex: 1;
       cursor: pointer;
+      font-family: var(--font-body);
     }
 
     .product-item .btn-detail:hover {
@@ -535,16 +667,17 @@
       text-transform: uppercase;
       letter-spacing: 1px;
       transition: all 0.4s ease;
-      box-shadow: 0 4px 20px rgba(201,168,76,0.2);
+      box-shadow: 0 4px 20px rgba(201, 168, 76, 0.2);
       text-decoration: none;
       flex: 2;
       border: none;
       cursor: pointer;
+      font-family: var(--font-body);
     }
 
     .product-item .btn-wa-order:hover {
       transform: translateY(-3px);
-      box-shadow: 0 8px 35px rgba(201,168,76,0.3);
+      box-shadow: 0 8px 35px rgba(201, 168, 76, 0.3);
       color: #fff;
       text-decoration: none;
     }
@@ -566,7 +699,7 @@
       content: '';
       flex: 1;
       height: 1px;
-      background: linear-gradient(to right, transparent, rgba(201,168,76,0.2), transparent);
+      background: linear-gradient(to right, transparent, rgba(201, 168, 76, 0.2), transparent);
     }
 
     .category-divider .divider-icon {
@@ -579,7 +712,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      border: 1px solid rgba(201,168,76,0.1);
+      border: 1px solid rgba(201, 168, 76, 0.1);
       flex-shrink: 0;
     }
 
@@ -600,15 +733,15 @@
       background: #fff;
       padding: 28px 30px;
       border-radius: 16px;
-      border: 1px solid rgba(201,168,76,0.06);
+      border: 1px solid rgba(201, 168, 76, 0.06);
       transition: all 0.4s ease;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
     }
 
     .faq-global .faq-card:hover {
       transform: translateY(-5px);
-      box-shadow: 0 12px 50px rgba(0,0,0,0.05);
-      border-color: rgba(201,168,76,0.12);
+      box-shadow: 0 12px 50px rgba(0, 0, 0, 0.05);
+      border-color: rgba(201, 168, 76, 0.12);
     }
 
     .faq-global .faq-card .faq-icon {
@@ -622,11 +755,11 @@
       margin-bottom: 18px;
       font-size: 24px;
       color: var(--gold);
-      border: 1px solid rgba(201,168,76,0.08);
+      border: 1px solid rgba(201, 168, 76, 0.08);
     }
 
     .faq-global .faq-card h4 {
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
       font-size: 20px;
       font-weight: 700;
       color: var(--charcoal);
@@ -647,7 +780,8 @@
       font-size: 14px;
       font-weight: 300;
       color: var(--default-color);
-      border-bottom: 1px solid rgba(201,168,76,0.04);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.04);
+      font-family: var(--font-body);
     }
 
     .faq-global .faq-card ul li:last-child {
@@ -679,8 +813,8 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse at 20% 50%, rgba(201,168,76,0.06) 0%, transparent 60%),
-        radial-gradient(ellipse at 80% 50%, rgba(201,168,76,0.04) 0%, transparent 60%);
+        radial-gradient(ellipse at 20% 50%, rgba(201, 168, 76, 0.06) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 50%, rgba(201, 168, 76, 0.04) 0%, transparent 60%);
     }
 
     .call-to-action .container {
@@ -692,18 +826,18 @@
       color: #fff;
       font-size: 36px;
       font-weight: 700;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
     }
 
     .call-to-action p {
-      color: rgba(255,255,255,0.7);
-      font-size: 18px;
-      font-weight: 300;
-      font-family: 'Cormorant Garamond', serif;
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 17px;
+      font-weight: 400;
+      font-family: var(--font-body);
     }
 
     .call-to-action .cta-btn {
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       font-weight: 600;
       font-size: 14px;
       letter-spacing: 2px;
@@ -714,18 +848,19 @@
       background: var(--gold-gradient);
       color: #fff;
       text-transform: uppercase;
-      box-shadow: 0 4px 35px rgba(201,168,76,0.3);
+      box-shadow: 0 4px 35px rgba(201, 168, 76, 0.3);
       position: relative;
       overflow: hidden;
       border: none;
       cursor: pointer;
+      text-decoration: none;
     }
 
     .call-to-action .cta-btn::before {
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(135deg, transparent 30%, rgba(255,255,255,0.15) 50%, transparent 70%);
+      background: linear-gradient(135deg, transparent 30%, rgba(255, 255, 255, 0.15) 50%, transparent 70%);
       transform: translateX(-100%);
       transition: transform 0.8s;
     }
@@ -736,15 +871,15 @@
 
     .call-to-action .cta-btn:hover {
       transform: translateY(-4px) scale(1.02);
-      box-shadow: 0 8px 50px rgba(201,168,76,0.4);
+      box-shadow: 0 8px 50px rgba(201, 168, 76, 0.4);
       color: #fff;
       text-decoration: none;
     }
 
-    /* ---------- Footer ---------- */
+    /* ---------- Footer Premium - Sama dengan Index ---------- */
     .footer {
       background: linear-gradient(135deg, #1a1614 0%, #2A2420 100%);
-      color: rgba(255,255,255,0.7);
+      color: rgba(255, 255, 255, 0.7);
       padding: 60px 0 30px;
       position: relative;
     }
@@ -760,33 +895,38 @@
     }
 
     .footer .sitename {
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 700;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-heading);
       background: var(--gold-gradient);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
-      letter-spacing: 2px;
+      letter-spacing: 1px;
     }
 
     .footer p {
-      font-weight: 300;
-      line-height: 1.9;
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 1.8;
+      font-family: var(--font-body);
+      text-align: left;
     }
 
     .footer h4 {
       color: #fff;
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 600;
       margin-bottom: 20px;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-heading);
+      text-align: left;
     }
 
     .footer .footer-links ul {
       list-style: none;
       padding: 0;
       margin: 0;
+      text-align: left;
     }
 
     .footer .footer-links ul li {
@@ -794,9 +934,12 @@
     }
 
     .footer .footer-links ul a {
-      color: rgba(255,255,255,0.5);
+      color: rgba(255, 255, 255, 0.5);
       transition: all 0.4s ease;
-      font-weight: 300;
+      font-weight: 400;
+      font-size: 15px;
+      font-family: var(--font-body);
+      text-align: left;
     }
 
     .footer .footer-links ul a:hover {
@@ -804,8 +947,14 @@
       padding-left: 8px;
     }
 
+    .footer .social-links {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-start;
+    }
+
     .footer .social-links a {
-      background: rgba(255,255,255,0.04);
+      background: rgba(255, 255, 255, 0.04);
       color: #fff;
       width: 44px;
       height: 44px;
@@ -814,20 +963,33 @@
       align-items: center;
       justify-content: center;
       transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      border: 1px solid rgba(201,168,76,0.1);
+      border: 1px solid rgba(201, 168, 76, 0.1);
       text-decoration: none;
     }
 
     .footer .social-links a:hover {
       background: var(--gold-gradient);
       transform: translateY(-4px);
-      box-shadow: 0 4px 25px rgba(201,168,76,0.25);
+      box-shadow: 0 4px 25px rgba(201, 168, 76, 0.25);
       border-color: transparent;
     }
 
+    .footer .footer-contact {
+      text-align: left;
+    }
+
+    .footer .footer-contact p {
+      font-size: 15px;
+      margin-bottom: 5px;
+      font-family: var(--font-body);
+      text-align: left;
+    }
+
     .footer .footer-contact a {
-      color: rgba(255,255,255,0.5);
+      color: rgba(255, 255, 255, 0.5);
       transition: color 0.4s ease;
+      font-size: 15px;
+      font-family: var(--font-body);
       text-decoration: none;
     }
 
@@ -837,9 +999,91 @@
 
     .footer .copyright {
       padding-top: 30px;
-      border-top: 1px solid rgba(255,255,255,0.04);
-      font-weight: 300;
+      border-top: 1px solid rgba(255, 255, 255, 0.04);
+      font-weight: 400;
       font-size: 14px;
+      font-family: var(--font-body);
+      text-align: center;
+    }
+
+    .footer .copyright .sitename {
+      font-size: 15px;
+    }
+
+    /* ---------- Footer Responsive: Desktop Rata Kiri, Mobile Rata Tengah ---------- */
+    @media (max-width: 768px) {
+      .footer .footer-about {
+        text-align: center;
+      }
+
+      .footer .footer-about p {
+        text-align: center;
+      }
+
+      .footer .footer-links ul {
+        text-align: center;
+      }
+
+      .footer .footer-links ul a {
+        text-align: center;
+        display: block;
+      }
+
+      .footer .social-links {
+        justify-content: center;
+      }
+
+      .footer .footer-contact {
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .footer .footer-contact p {
+        text-align: center;
+      }
+
+      .footer h4 {
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .footer .sitename {
+        font-size: 22px;
+      }
+
+      .footer .footer-about {
+        text-align: center;
+      }
+
+      .footer .footer-about p {
+        text-align: center;
+      }
+
+      .footer .footer-links ul {
+        text-align: center;
+      }
+
+      .footer .footer-links ul a {
+        text-align: center;
+        display: block;
+      }
+
+      .footer .social-links {
+        justify-content: center;
+      }
+
+      .footer .footer-contact {
+        text-align: center;
+      }
+
+      .footer .footer-contact p {
+        text-align: center;
+      }
+
+      .footer h4 {
+        text-align: center;
+      }
     }
 
     /* ---------- Floating WhatsApp ---------- */
@@ -856,7 +1100,7 @@
       align-items: center;
       justify-content: center;
       font-size: 30px;
-      box-shadow: 0 4px 35px rgba(201,168,76,0.35);
+      box-shadow: 0 4px 35px rgba(201, 168, 76, 0.35);
       transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       z-index: 999;
       text-decoration: none;
@@ -865,7 +1109,7 @@
 
     .wa-float:hover {
       transform: scale(1.1) translateY(-5px);
-      box-shadow: 0 8px 50px rgba(201,168,76,0.45);
+      box-shadow: 0 8px 50px rgba(201, 168, 76, 0.45);
       color: #fff;
       text-decoration: none;
     }
@@ -875,13 +1119,20 @@
       position: absolute;
       inset: -4px;
       border-radius: 50%;
-      border: 2px solid rgba(201,168,76,0.2);
+      border: 2px solid rgba(201, 168, 76, 0.2);
       animation: wa-pulse 2s ease-in-out infinite;
     }
 
     @keyframes wa-pulse {
-      0% { transform: scale(1); opacity: 1; }
-      100% { transform: scale(1.4); opacity: 0; }
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      100% {
+        transform: scale(1.4);
+        opacity: 0;
+      }
     }
 
     /* ---------- Scroll Top ---------- */
@@ -897,7 +1148,7 @@
       height: 50px;
       border-radius: 50%;
       transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      box-shadow: 0 4px 25px rgba(201,168,76,0.25);
+      box-shadow: 0 4px 25px rgba(201, 168, 76, 0.25);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -920,7 +1171,7 @@
 
     .scroll-top:hover {
       transform: translateY(-5px);
-      box-shadow: 0 8px 35px rgba(201,168,76,0.35);
+      box-shadow: 0 8px 35px rgba(201, 168, 76, 0.35);
       text-decoration: none;
     }
 
@@ -932,82 +1183,190 @@
 
     /* ---------- Responsive ---------- */
     @media (max-width: 992px) {
-      .page-title h1 { font-size: 40px; }
-      .section-title p { font-size: 32px; }
-      .call-to-action h3 { font-size: 30px; }
-      .category-header { 
-        flex-direction: column; 
-        text-align: center; 
+      .page-title h1 {
+        font-size: 40px;
+      }
+
+      .section-title p {
+        font-size: 34px;
+      }
+
+      .call-to-action h3 {
+        font-size: 30px;
+      }
+
+      .category-header {
+        flex-direction: column;
+        text-align: center;
         padding: 18px 20px;
       }
+
       .category-header .category-tags {
         justify-content: center;
       }
-      .portfolio-filters li { 
-        padding: 8px 20px; 
-        font-size: 13px; 
+
+      .portfolio-filters li {
+        padding: 8px 20px;
+        font-size: 13px;
       }
+
       .faq-global .faq-grid {
         grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       }
     }
 
     @media (max-width: 768px) {
-      .page-title { padding: 130px 0 60px; }
-      .page-title h1 { font-size: 32px; }
-      .page-title p { font-size: 17px; }
-      .section-title p { font-size: 26px; }
-      .section-title h2::before,
-      .section-title h2::after { width: 25px; margin: 0 10px; }
-      .call-to-action h3 { font-size: 24px; }
-      .call-to-action .cta-btn { padding: 14px 35px; font-size: 12px; }
-      .portfolio-filters li { 
-        padding: 6px 16px; 
-        font-size: 12px; 
+      .page-title {
+        padding: 130px 0 60px;
       }
-      .product-item .product-body { padding: 18px 18px 22px; }
-      .product-item h4 { font-size: 17px; }
+
+      .page-title h1 {
+        font-size: 32px;
+      }
+
+      .page-title p {
+        font-size: 17px;
+      }
+
+      .section-title p {
+        font-size: 28px;
+      }
+
+      .section-title h2::before,
+      .section-title h2::after {
+        width: 25px;
+        margin: 0 10px;
+      }
+
+      .call-to-action h3 {
+        font-size: 24px;
+      }
+
+      .call-to-action .cta-btn {
+        padding: 14px 35px;
+        font-size: 12px;
+      }
+
+      .portfolio-filters li {
+        padding: 6px 16px;
+        font-size: 12px;
+      }
+
+      .product-item .product-body {
+        padding: 18px 18px 22px;
+      }
+
+      .product-item h4 {
+        font-size: 17px;
+      }
+
       .product-item .product-actions {
         flex-direction: column;
       }
+
       .product-item .btn-detail,
       .product-item .btn-wa-order {
         width: 100%;
         flex: none;
       }
-      .faq-global { padding: 60px 0; }
+
+      .faq-global {
+        padding: 60px 0;
+      }
+
       .faq-global .faq-grid {
         grid-template-columns: 1fr;
       }
-      .wa-float { width: 50px; height: 50px; font-size: 24px; bottom: 20px; right: 20px; }
-      .scroll-top { width: 40px; height: 40px; right: 20px; }
-      .scroll-top i { font-size: 20px; }
-      .category-header h3 { font-size: 20px; }
-      .category-divider { margin: 35px 0 30px; }
+
+      .wa-float {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+        bottom: 20px;
+        right: 20px;
+      }
+
+      .scroll-top {
+        width: 40px;
+        height: 40px;
+        right: 20px;
+      }
+
+      .scroll-top i {
+        font-size: 20px;
+      }
+
+      .category-header h3 {
+        font-size: 20px;
+      }
+
+      .category-divider {
+        margin: 35px 0 30px;
+      }
     }
 
     @media (max-width: 576px) {
-      .page-title h1 { font-size: 26px; }
-      .page-title p { font-size: 15px; }
-      .section-title p { font-size: 22px; }
-      .section-title h2 { font-size: 11px; letter-spacing: 3px; }
-      .section-title h2::before,
-      .section-title h2::after { width: 15px; margin: 0 6px; }
-      .product-item .product-body { padding: 15px 15px 20px; }
-      .product-item h4 { font-size: 16px; }
-      .portfolio-filters li { 
-        padding: 5px 12px; 
-        font-size: 11px; 
+      .page-title h1 {
+        font-size: 26px;
       }
-      .category-header { padding: 14px 16px; }
-      .category-header .category-tags span { font-size: 10px; padding: 3px 10px; }
-      .call-to-action .cta-btn { padding: 12px 28px; font-size: 11px; }
-      .footer .sitename { font-size: 22px; }
-      .faq-global .faq-card { padding: 20px; }
-      .faq-global .faq-card h4 { font-size: 18px; }
+
+      .page-title p {
+        font-size: 15px;
+      }
+
+      .section-title p {
+        font-size: 24px;
+      }
+
+      .section-title h2 {
+        font-size: 11px;
+        letter-spacing: 3px;
+      }
+
+      .section-title h2::before,
+      .section-title h2::after {
+        width: 15px;
+        margin: 0 6px;
+      }
+
+      .product-item .product-body {
+        padding: 15px 15px 20px;
+      }
+
+      .product-item h4 {
+        font-size: 16px;
+      }
+
+      .portfolio-filters li {
+        padding: 5px 12px;
+        font-size: 11px;
+      }
+
+      .category-header {
+        padding: 14px 16px;
+      }
+
+      .category-header .category-tags span {
+        font-size: 10px;
+        padding: 3px 10px;
+      }
+
+      .call-to-action .cta-btn {
+        padding: 12px 28px;
+        font-size: 11px;
+      }
+
+      .faq-global .faq-card {
+        padding: 20px;
+      }
+
+      .faq-global .faq-card h4 {
+        font-size: 18px;
+      }
     }
   </style>
 </head>
+
 <body class="produk-page">
 
   <header id="header" class="header d-flex align-items-center fixed-top">
@@ -1029,7 +1388,9 @@
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <a class="btn-getstarted d-none d-lg-inline-flex text-decoration-none" href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20ingin%20tanya-tanya%20soal%20hampers" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i> Chat WhatsApp</a>
+      <a class="btn-getstarted d-none d-lg-inline-flex text-decoration-none"
+        href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20ingin%20tanya-tanya%20soal%20hampers"
+        target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i> Chat WhatsApp</a>
 
     </div>
   </header>
@@ -1065,26 +1426,6 @@
 
           <div class="row gy-4 product-grid" data-aos="fade-up" data-aos-delay="200">
 
-            <!-- ============================================ -->
-            <!-- KATEGORI: HAMPERS LEBARAN -->
-            <!-- ============================================ -->
-            <div class="col-12 cat-group cat-lebaran">
-              <div class="category-header">
-                <h3><i class="bi bi-moon-stars" style="color: var(--gold); margin-right: 10px;"></i> Hampers Lebaran</h3>
-                <div class="category-tags">
-                  <span class="tag-primary"><i class="bi bi-tag"></i> hampers lebaran</span>
-                  <span class="tag-primary"><i class="bi bi-tag"></i> parcel lebaran</span>
-                  <span><i class="bi bi-tag"></i> hampers idul fitri</span>
-                  <span><i class="bi bi-tag"></i> hampers lebaran premium</span>
-                  <span><i class="bi bi-tag"></i> parcel lebaran murah</span>
-                  <span><i class="bi bi-tag"></i> hampers lebaran untuk mertua</span>
-                  <span><i class="bi bi-tag"></i> hampers lebaran perusahaan</span>
-                  <span><i class="bi bi-tag"></i> bingkisan hari raya</span>
-                  <span><i class="bi bi-tag"></i> hadiah lebaran</span>
-                </div>
-              </div>
-            </div>
-
             <!-- Produk Lebaran 1 -->
             <div class="col-lg-4 col-md-6 portfolio-item filter-lebaran">
               <div class="product-item">
@@ -1094,7 +1435,8 @@
                 <div class="product-body">
                   <div class="product-cat"><i class="bi bi-moon-stars"></i> Hampers Lebaran</div>
                   <h4>Set Kue Kering Premium</h4>
-                  <p>Paket kue kering spesial untuk momen lebaran dengan pilihan Nastar, Kastengel, dan Putri Salju premium.</p>
+                  <p>Paket kue kering spesial untuk momen lebaran dengan pilihan Nastar, Kastengel, dan Putri Salju
+                    premium.</p>
                   <div class="product-features">
                     <span>Nastar</span>
                     <span>Kastengel</span>
@@ -1102,10 +1444,11 @@
                     <span>Premium Box</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=kue-kering-premium" class="btn-detail">
+                    <a href="Set Kue Kering Premium.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Set%20Kue%20Kering%20Premium" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Set%20Kue%20Kering%20Premium"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1128,10 +1471,11 @@
                     <span>Custom Box</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=paket-ibadah" class="btn-detail">
+                    <a href="Paket Ibadah.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Paket%20Ibadah" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Paket%20Ibadah"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1141,7 +1485,8 @@
             <div class="col-lg-4 col-md-6 portfolio-item filter-lebaran">
               <div class="product-item">
                 <div class="product-img-wrap">
-                  <img src="assets/img/produk/set cangkir.webp" alt="Set Cangkir Keramik &amp; Artisan Tea" loading="lazy">
+                  <img src="assets/img/produk/set cangkir.webp" alt="Set Cangkir Keramik &amp; Artisan Tea"
+                    loading="lazy">
                 </div>
                 <div class="product-body">
                   <div class="product-cat"><i class="bi bi-moon-stars"></i> Hampers Lebaran</div>
@@ -1154,44 +1499,23 @@
                     <span>Gift Wrap</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=set-cangkir-tea" class="btn-detail">
+                    <a href="Set Cangkir Keramik & Artisan Tea.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Set%20Cangkir%20Keramik%20%26%20Artisan%20Tea" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Set%20Cangkir%20Keramik%20%26%20Artisan%20Tea"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- ============================================ -->
-            <!-- KATEGORI: HAMPERS NATAL -->
-            <!-- ============================================ -->
-            <div class="col-12 cat-group cat-natal">
-              <div class="category-divider">
-                <span class="divider-icon"><i class="bi bi-snow"></i></span>
-              </div>
-              <div class="category-header">
-                <h3><i class="bi bi-snow" style="color: var(--gold); margin-right: 10px;"></i> Hampers Natal</h3>
-                <div class="category-tags">
-                  <span class="tag-primary"><i class="bi bi-tag"></i> hampers natal</span>
-                  <span class="tag-primary"><i class="bi bi-tag"></i> christmas hampers</span>
-                  <span><i class="bi bi-tag"></i> parcel natal</span>
-                  <span><i class="bi bi-tag"></i> hampers natal unik</span>
-                  <span><i class="bi bi-tag"></i> hampers natal premium</span>
-                  <span><i class="bi bi-tag"></i> hampers natal untuk kolega</span>
-                  <span><i class="bi bi-tag"></i> hampers natal custom isi</span>
-                  <span><i class="bi bi-tag"></i> kado natal</span>
-                  <span><i class="bi bi-tag"></i> bingkisan natal</span>
-                  <span><i class="bi bi-tag"></i> merry christmas gift</span>
-                </div>
-              </div>
-            </div>
 
             <!-- Produk Natal 1 -->
             <div class="col-lg-4 col-md-6 portfolio-item filter-natal">
               <div class="product-item">
                 <div class="product-img-wrap">
-                  <img src="assets/img/produk/coklat.webp" alt="Artisan Chocolate Box &amp; Scented Candle" loading="lazy">
+                  <img src="assets/img/produk/coklat.webp" alt="Artisan Chocolate Box &amp; Scented Candle"
+                    loading="lazy">
                 </div>
                 <div class="product-body">
                   <div class="product-cat"><i class="bi bi-snow"></i> Hampers Natal</div>
@@ -1204,10 +1528,11 @@
                     <span>Gift Tag</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=artisan-chocolate" class="btn-detail">
+                    <a href="Artisan Chocolate Box & Scented Candle.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Artisan%20Chocolate%20Box%20%26%20Scented%20Candle" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Artisan%20Chocolate%20Box%20%26%20Scented%20Candle"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1230,10 +1555,11 @@
                     <span>Custom Label</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=gingerbread-mug" class="btn-detail">
+                    <a href="Gingerbread Cookies & Mug Tema Natal.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Gingerbread%20Cookies%20%26%20Mug%20Tema%20Natal" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Gingerbread%20Cookies%20%26%20Mug%20Tema%20Natal"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1243,7 +1569,8 @@
             <div class="col-lg-4 col-md-6 portfolio-item filter-natal">
               <div class="product-item">
                 <div class="product-img-wrap">
-                  <img src="assets/img/produk/wine.webp" alt="Premium Wine/Sparkling Juice &amp; Roasted Nuts" loading="lazy">
+                  <img src="assets/img/produk/wine.webp" alt="Premium Wine/Sparkling Juice &amp; Roasted Nuts"
+                    loading="lazy">
                 </div>
                 <div class="product-body">
                   <div class="product-cat"><i class="bi bi-snow"></i> Hampers Natal</div>
@@ -1256,42 +1583,23 @@
                     <span>Elegant Box</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=premium-wine-nuts" class="btn-detail">
+                    <a href="Premium Wine & Roasted Nuts.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Premium%20Wine%20%26%20Roasted%20Nuts" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Premium%20Wine%20%26%20Roasted%20Nuts"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- ============================================ -->
-            <!-- KATEGORI: HAMPERS TAHUN BARU -->
-            <!-- ============================================ -->
-            <div class="col-12 cat-group cat-tahunbaru">
-              <div class="category-divider">
-                <span class="divider-icon"><i class="bi bi-calendar-event"></i></span>
-              </div>
-              <div class="category-header">
-                <h3><i class="bi bi-calendar-event" style="color: var(--gold); margin-right: 10px;"></i> Hampers Tahun Baru</h3>
-                <div class="category-tags">
-                  <span class="tag-primary"><i class="bi bi-tag"></i> hampers tahun baru</span>
-                  <span class="tag-primary"><i class="bi bi-tag"></i> new year hampers</span>
-                  <span><i class="bi bi-tag"></i> gift box tahun baru</span>
-                  <span><i class="bi bi-tag"></i> parcel tahun baru</span>
-                  <span><i class="bi bi-tag"></i> hampers tahun baru perusahaan</span>
-                  <span><i class="bi bi-tag"></i> hampers akhir tahun untuk klien</span>
-                  <span><i class="bi bi-tag"></i> bingkisan pergantian tahun</span>
-                  <span><i class="bi bi-tag"></i> year-end gift</span>
-                </div>
-              </div>
-            </div>
 
             <!-- Produk Tahun Baru 1 -->
             <div class="col-lg-4 col-md-6 portfolio-item filter-tahunbaru">
               <div class="product-item">
                 <div class="product-img-wrap">
-                  <img src="assets/img/produk/kalender.webp" alt="Desk Calendar Premium 2027 &amp; Planner Book" loading="lazy">
+                  <img src="assets/img/produk/kalender.webp" alt="Desk Calendar Premium 2027 &amp; Planner Book"
+                    loading="lazy">
                 </div>
                 <div class="product-body">
                   <div class="product-cat"><i class="bi bi-calendar-event"></i> Hampers Tahun Baru</div>
@@ -1304,10 +1612,11 @@
                     <span>Custom Cover</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=calendar-planner" class="btn-detail">
+                    <a href="Desk Calendar Premium 2027 & Planner Book.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Desk%20Calendar%20Premium%202027%20%26%20Planner%20Book" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Desk%20Calendar%20Premium%202027%20%26%20Planner%20Book"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1317,7 +1626,8 @@
             <div class="col-lg-4 col-md-6 portfolio-item filter-tahunbaru">
               <div class="product-item">
                 <div class="product-img-wrap">
-                  <img src="assets/img/produk/snack.webp" alt="Gourmet Snack Box &amp; Premium Coffee Blend" loading="lazy">
+                  <img src="assets/img/produk/snack.webp" alt="Gourmet Snack Box &amp; Premium Coffee Blend"
+                    loading="lazy">
                 </div>
                 <div class="product-body">
                   <div class="product-cat"><i class="bi bi-calendar-event"></i> Hampers Tahun Baru</div>
@@ -1330,10 +1640,11 @@
                     <span>Gift Wrap</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=gourmet-snack-coffee" class="btn-detail">
+                    <a href="Gourmet Snack Box & Premium Coffee Blend.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Gourmet%20Snack%20Box%20%26%20Premium%20Coffee%20Blend" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Gourmet%20Snack%20Box%20%26%20Premium%20Coffee%20Blend"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1356,32 +1667,16 @@
                     <span>Premium Box</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=tumbler-diffuser" class="btn-detail">
+                    <a href="Tumbler Custom & Diffuser Set.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Tumbler%20Custom%20%26%20Diffuser%20Set" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Tumbler%20Custom%20%26%20Diffuser%20Set"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- ============================================ -->
-            <!-- KATEGORI: SOUVENIR & MERCHANDISE -->
-            <!-- ============================================ -->
-            <div class="col-12 cat-group cat-souvenir">
-              <div class="category-divider">
-                <span class="divider-icon"><i class="bi bi-box-seam"></i></span>
-              </div>
-              <div class="category-header">
-                <h3><i class="bi bi-box-seam" style="color: var(--gold); margin-right: 10px;"></i> Souvenir &amp; Merchandise Kantor</h3>
-                <div class="category-tags">
-                  <span><i class="bi bi-tag"></i> souvenir kantor</span>
-                  <span><i class="bi bi-tag"></i> souvenir custom</span>
-                  <span><i class="bi bi-tag"></i> merchandise kantor</span>
-                  <span><i class="bi bi-tag"></i> seminar kit</span>
-                </div>
-              </div>
-            </div>
 
             <!-- Souvenir 1 -->
             <div class="col-lg-4 col-md-6 portfolio-item filter-souvenir">
@@ -1399,10 +1694,11 @@
                     <span>Min. 10 pcs</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=tumbler-custom" class="btn-detail">
+                    <a href="Tumbler Custom Logo.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Tumbler%20Custom%20Logo" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Tumbler%20Custom%20Logo"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1424,10 +1720,11 @@
                     <span>Ramah Lingkungan</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=totebag-kanvas" class="btn-detail">
+                    <a href="Totebag Kanvas.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Totebag%20Kanvas" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Totebag%20Kanvas"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1450,29 +1747,12 @@
                     <span>Tas</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=seminar-kit" class="btn-detail">
+                    <a href="Paket Seminar Lengkap.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Lengkap" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Lengkap"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- ============================================ -->
-            <!-- KATEGORI: CORPORATE GIFT -->
-            <!-- ============================================ -->
-            <div class="col-12 cat-group cat-corporate">
-              <div class="category-divider">
-                <span class="divider-icon"><i class="bi bi-briefcase"></i></span>
-              </div>
-              <div class="category-header">
-                <h3><i class="bi bi-briefcase" style="color: var(--gold); margin-right: 10px;"></i> Corporate Gift</h3>
-                <div class="category-tags">
-                  <span><i class="bi bi-tag"></i> corporate gift</span>
-                  <span><i class="bi bi-tag"></i> hampers eksklusif</span>
-                  <span><i class="bi bi-tag"></i> gift apresiasi</span>
-                  <span><i class="bi bi-tag"></i> hampers premium</span>
                 </div>
               </div>
             </div>
@@ -1493,10 +1773,11 @@
                     <span>Custom Label</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=hampers-eksekutif" class="btn-detail">
+                    <a href="Hampers Eksekutif.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Hampers%20Eksekutif" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Hampers%20Eksekutif"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1518,10 +1799,11 @@
                     <span>Custom Message</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=parcel-hari-raya" class="btn-detail">
+                    <a href="Parcel Hari Raya Korporat.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Parcel%20Hari%20Raya%20Korporat" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Parcel%20Hari%20Raya%20Korporat"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1543,10 +1825,11 @@
                     <span>Personalized</span>
                   </div>
                   <div class="product-actions">
-                    <a href="detail-produk.html?id=gift-apresiasi" class="btn-detail">
+                    <a href="Gift Set Apresiasi Karyawan.html" class="btn-detail">
                       <i class="bi bi-eye"></i> Detail
                     </a>
-                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Gift%20Set%20Apresiasi%20Karyawan" target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
+                    <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20tertarik%20dengan%20Gift%20Set%20Apresiasi%20Karyawan"
+                      target="_blank" rel="noopener" class="btn-wa-order"><i class="bi bi-whatsapp"></i> Pesan</a>
                   </div>
                 </div>
               </div>
@@ -1557,60 +1840,6 @@
       </div>
     </section><!-- /Produk Section -->
 
-    <!-- ============================================ -->
-    <!-- FAQ GLOBAL SECTION - Sebelum Footer -->
-    <!-- ============================================ -->
-    <section id="faq-produk" class="faq-global section">
-      <div class="container">
-        <div class="section-title" data-aos="fade-up">
-          <h2>FAQ</h2>
-          <p>Pertanyaan Seputar <span>Hampers</span></p>
-        </div>
-
-        <div class="faq-grid" data-aos="fade-up" data-aos-delay="100">
-
-          <!-- FAQ Lebaran -->
-          <div class="faq-card">
-            <div class="faq-icon"><i class="bi bi-moon-stars"></i></div>
-            <h4>Hampers Lebaran</h4>
-            <ul>
-              <li><i class="bi bi-question-circle"></i> <span class="question-mark">Q:</span> Apa isi hampers lebaran yang bagus?</li>
-              <li><i class="bi bi-clock"></i> <span class="question-mark">Q:</span> Kapan waktu yang tepat mengirim hampers lebaran?</li>
-              <li><i class="bi bi-box"></i> <span class="question-mark">Q:</span> Hampers lebaran untuk mertua</li>
-              <li><i class="bi bi-building"></i> <span class="question-mark">Q:</span> Hampers lebaran perusahaan custom logo</li>
-              <li><i class="bi bi-star"></i> <span class="question-mark">Q:</span> Rekomendasi hampers lebaran premium</li>
-            </ul>
-          </div>
-
-          <!-- FAQ Natal -->
-          <div class="faq-card">
-            <div class="faq-icon"><i class="bi bi-snow"></i></div>
-            <h4>Hampers Natal</h4>
-            <ul>
-              <li><i class="bi bi-question-circle"></i> <span class="question-mark">Q:</span> Ide hampers natal selain kue?</li>
-              <li><i class="bi bi-currency-dollar"></i> <span class="question-mark">Q:</span> Harga rata-rata hampers natal?</li>
-              <li><i class="bi bi-people"></i> <span class="question-mark">Q:</span> Hampers natal untuk kolega kerja</li>
-              <li><i class="bi bi-palette"></i> <span class="question-mark">Q:</span> Hampers natal custom isi</li>
-              <li><i class="bi bi-gift"></i> <span class="question-mark">Q:</span> Gift natal untuk keluarga</li>
-            </ul>
-          </div>
-
-          <!-- FAQ Tahun Baru -->
-          <div class="faq-card">
-            <div class="faq-icon"><i class="bi bi-calendar-event"></i></div>
-            <h4>Hampers Tahun Baru</h4>
-            <ul>
-              <li><i class="bi bi-question-circle"></i> <span class="question-mark">Q:</span> Hadiah yang cocok untuk tahun baru?</li>
-              <li><i class="bi bi-building"></i> <span class="question-mark">Q:</span> Hampers tahun baru perusahaan</li>
-              <li><i class="bi bi-people"></i> <span class="question-mark">Q:</span> Hampers akhir tahun untuk klien</li>
-              <li><i class="bi bi-gift"></i> <span class="question-mark">Q:</span> Bingkisan pergantian tahun</li>
-              <li><i class="bi bi-star"></i> <span class="question-mark">Q:</span> Ide hampers tahun baru 2027</li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-    </section><!-- /FAQ Global Section -->
 
     <!-- Call To Action Section -->
     <section id="call-to-action" class="call-to-action section dark-background">
@@ -1621,7 +1850,9 @@
             <p>Ceritakan kebutuhan hampers Anda, tim GHampers siap membantu dari konsultasi hingga pengiriman.</p>
           </div>
           <div class="col-xl-3 cta-btn-container text-center">
-            <a class="cta-btn align-middle" href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20ingin%20konsultasi%20produk%20hampers" target="_blank" rel="noopener">Chat via WhatsApp</a>
+            <a class="cta-btn align-middle"
+              href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20ingin%20konsultasi%20produk%20hampers"
+              target="_blank" rel="noopener">Chat via WhatsApp</a>
           </div>
         </div>
       </div>
@@ -1636,9 +1867,11 @@
           <a href="index.html" class="logo d-flex align-items-center text-decoration-none">
             <span class="sitename">GHampers</span>
           </a>
-          <p>Studio hampers &amp; corporate gift yang membantu Anda menghadirkan kado bermakna untuk setiap momen berharga — mulai dari souvenir kantor hingga corporate gift eksklusif.</p>
+          <p>Studio hampers &amp; corporate gift yang membantu Anda menghadirkan kado bermakna untuk setiap momen
+            berharga — mulai dari souvenir kantor hingga corporate gift eksklusif.</p>
           <div class="social-links d-flex mt-3">
-            <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20ingin%20tanya-tanya%20soal%20hampers" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20ingin%20tanya-tanya%20soal%20hampers"
+              target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
             <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
             <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
             <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
@@ -1667,24 +1900,25 @@
           </ul>
         </div>
 
-        <div class="col-lg-4 col-md-6 footer-contact text-center text-md-start">
+        <div class="col-lg-4 col-md-6 footer-contact">
           <h4>Hubungi Kami</h4>
-          <p>Jl. Contoh Alamat No. 88, Jakarta</p>
-          <p class="mt-3"><strong>WhatsApp:</strong> <a href="https://wa.me/6288989643555" target="_blank" rel="noopener">+6288989643555</a></p>
-          <p><strong>Email:</strong> <a href="mailto:hello@ghampers.id">hello@ghampers.id</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/6288989643555" target="_blank"
+              rel="noopener">+6288989643555</a></p>
         </div>
 
       </div>
     </div>
 
-    <div class="container copyright text-center mt-4">
-      <p>© <span>2026</span> <strong class="px-1 sitename">GHampers</strong> <span>All Rights Reserved</span></p>
+    <div class="container copyright text-center mt-4" style="text-align: center !important;">
+      <p style="text-align: center !important; margin: 0 auto;">© <span>2026</span> <strong
+          class="px-1 sitename">GHampers</strong> <span>All Rights Reserved</span></p>
     </div>
 
   </footer>
 
   <!-- Floating WhatsApp Button -->
-  <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20ingin%20tanya-tanya%20soal%20hampers" target="_blank" rel="noopener" class="wa-float" aria-label="Chat WhatsApp">
+  <a href="https://wa.me/6288989643555?text=Halo%20GHampers%2C%20saya%20ingin%20tanya-tanya%20soal%20hampers"
+    target="_blank" rel="noopener" class="wa-float" aria-label="Chat WhatsApp">
     <i class="bi bi-whatsapp"></i>
   </a>
 
@@ -1710,13 +1944,13 @@
 
   <!-- Product Filter Script -->
   <script>
-    document.addEventListener('DOMContentLoaded', function() {
+    document.addEventListener('DOMContentLoaded', function () {
       const filterButtons = document.querySelectorAll('.portfolio-filters li');
       const productItems = document.querySelectorAll('.product-grid .portfolio-item');
       const catGroups = document.querySelectorAll('.product-grid .cat-group');
 
-      filterButtons.forEach(function(btn) {
-        btn.addEventListener('click', function() {
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
           filterButtons.forEach(b => b.classList.remove('filter-active'));
           btn.classList.add('filter-active');
 
@@ -1729,10 +1963,10 @@
             const filterClass = filterValue.replace('.', '');
             const catName = filterClass.replace('filter-', '');
 
-            productItems.forEach(function(item) {
+            productItems.forEach(function (item) {
               item.style.display = item.classList.contains(filterClass) ? '' : 'none';
             });
-            catGroups.forEach(function(group) {
+            catGroups.forEach(function (group) {
               group.style.display = group.classList.contains('cat-' + catName) ? '' : 'none';
             });
           }
