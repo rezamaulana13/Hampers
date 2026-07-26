@@ -21,7 +21,6 @@
     </image:image>
   </url>
 
-  <!-- Halaman Index -->
   <url>
     <loc>https://ghampers.vercel.app/index.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -33,7 +32,6 @@
        HALAMAN STATIS - HIGH PRIORITY
        ============================================================ -->
 
-  <!-- Halaman Produk -->
   <url>
     <loc>https://ghampers.vercel.app/produk.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -41,7 +39,6 @@
     <priority>0.9</priority>
   </url>
 
-  <!-- Halaman About -->
   <url>
     <loc>https://ghampers.vercel.app/about.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -49,11 +46,6 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- ============================================================
-       HALAMAN KONTEN - MEDIUM PRIORITY
-       ============================================================ -->
-
-  <!-- Halaman Blog -->
   <url>
     <loc>https://ghampers.vercel.app/blog.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -61,7 +53,6 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Halaman Galeri -->
   <url>
     <loc>https://ghampers.vercel.app/galeri.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -69,7 +60,6 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Halaman Kontak -->
   <url>
     <loc>https://ghampers.vercel.app/kontak.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -81,7 +71,6 @@
        BLOG DETAIL ARTICLES - MEDIUM PRIORITY
        ============================================================ -->
 
-  <!-- Blog 1: Tips Memilih Hampers untuk Klien -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-5-tips-memilih-hampers.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -93,7 +82,6 @@
     </image:image>
   </url>
 
-  <!-- Blog 2: Ide Corporate Gift Anti Mainstream -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-ide-corporate-gift-anti-mainstream.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -105,19 +93,17 @@
     </image:image>
   </url>
 
-  <!-- Blog 3: Panduan Memilih Souvenir Kantor -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-panduan-memilih-souvenir-kantor.html</loc>
     <lastmod>2026-07-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
-      <image:loc>https://ghampers.vercel.app/assets/img/blog/souvenir.webp</image:loc>
+      <image:loc>https://ghampers.vercel.app/assets/img/blog/sorvenir.webp</image:loc>
       <image:title>Panduan Memilih Souvenir Kantor Sesuai Budget</image:title>
     </image:image>
   </url>
 
-  <!-- Blog 4: Isi Seminar Kit yang Wajib -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-isi-seminar-kit-wajib.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -129,7 +115,6 @@
     </image:image>
   </url>
 
-  <!-- Blog 5: Custom Packaging Penting -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-custom-packaging-penting.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -141,7 +126,6 @@
     </image:image>
   </url>
 
-  <!-- Blog 6: Menghitung Budget Hampers -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-menghitung-budget-hampers.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -153,7 +137,6 @@
     </image:image>
   </url>
 
-  <!-- Blog 7: Inspirasi Hampers Lebaran -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-inspirasi-hampers-lebaran.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -165,7 +148,6 @@
     </image:image>
   </url>
 
-  <!-- Blog 8: Tips Memilih Hampers Natal -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-tips-memilih-hampers-natal.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -177,7 +159,6 @@
     </image:image>
   </url>
 
-  <!-- Blog 9: Ide Gift Tahun Baru -->
   <url>
     <loc>https://ghampers.vercel.app/blog-detail-ide-gift-tahun-baru.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -193,7 +174,7 @@
        DETAIL PRODUK - LOW PRIORITY
        ============================================================ -->
 
-  <!-- Detail Produk: Set Kue Kering Premium -->
+  <!-- Produk Lebaran -->
   <url>
     <loc>https://ghampers.vercel.app/Set-Kue-Kering-Premium.html</loc>
     <lastmod>2026-07-26</lastmod>
@@ -205,8 +186,145 @@
     </image:image>
   </url>
 
+  <!-- Produk Natal -->
+  <url>
+    <loc>https://ghampers.vercel.app/Artisan-Chocolate-Box-&-Scented-Candle.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/coklat.webp</image:loc>
+      <image:title>Artisan Chocolate Box &amp; Scented Candle - Hampers Natal</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://ghampers.vercel.app/Gingerbread-Cookies-&-Mug-Tema-Natal.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/gelas.webp</image:loc>
+      <image:title>Gingerbread Cookies &amp; Mug Tema Natal</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://ghampers.vercel.app/Premium-Wine-&-Roasted-Nuts.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/wine.webp</image:loc>
+      <image:title>Premium Wine &amp; Roasted Nuts - Hampers Natal</image:title>
+    </image:image>
+  </url>
+
+  <!-- Produk Tahun Baru -->
+  <url>
+    <loc>https://ghampers.vercel.app/Desk-Calendar-Premium-2027-&-Planner-Book.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/kalender.webp</image:loc>
+      <image:title>Desk Calendar Premium 2027 &amp; Planner Book</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://ghampers.vercel.app/Gourmet-Snack-Box-&-Premium-Coffee-Blend.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/snack.webp</image:loc>
+      <image:title>Gourmet Snack Box &amp; Premium Coffee Blend</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://ghampers.vercel.app/Tumbler-Custom-&-Diffuser-Set.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/tumblers.webp</image:loc>
+      <image:title>Tumbler Custom &amp; Diffuser Set</image:title>
+    </image:image>
+  </url>
+
+  <!-- Souvenir Custom -->
+  <url>
+    <loc>https://ghampers.vercel.app/Tumbler-Custom-Logo.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/tamblercustom.webp</image:loc>
+      <image:title>Tumbler Custom Logo - Souvenir Custom</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://ghampers.vercel.app/Totebag-Kanvas.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/totebagcustom.webp</image:loc>
+      <image:title>Totebag Kanvas - Souvenir Custom</image:title>
+    </image:image>
+  </url>
+
+  <!-- Seminar Kit -->
+  <url>
+    <loc>https://ghampers.vercel.app/Paket-Seminar-Lengkap.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/seminarkit.webp</image:loc>
+      <image:title>Paket Seminar Lengkap - Seminar Kit</image:title>
+    </image:image>
+  </url>
+
+  <!-- Corporate Gift -->
+  <url>
+    <loc>https://ghampers.vercel.app/Hampers-Eksekutif.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/eksekutif.webp</image:loc>
+      <image:title>Hampers Eksekutif - Corporate Gift</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://ghampers.vercel.app/Parcel-Hari-Raya-Korporat.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/parcelHR.webp</image:loc>
+      <image:title>Parcel Hari Raya Korporat - Corporate Gift</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://ghampers.vercel.app/Gift-Set-Apresiasi-Karyawan.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://ghampers.vercel.app/assets/img/produk/apresiasi.webp</image:loc>
+      <image:title>Gift Set Apresiasi Karyawan - Corporate Gift</image:title>
+    </image:image>
+  </url>
+
   <!-- ============================================================
-       URL REWRITE / SEO FRIENDLY (REDIRECT)
+       URL REWRITE / SEO FRIENDLY - HIGH PRIORITY
        ============================================================ -->
 
   <!-- Hampers Lebaran -->
@@ -284,7 +402,10 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Blog SEO Friendly URLs -->
+  <!-- ============================================================
+       BLOG SEO FRIENDLY URLS - LOW PRIORITY
+       ============================================================ -->
+
   <url>
     <loc>https://ghampers.vercel.app/blog/ide-hampers-lebaran</loc>
     <lastmod>2026-07-26</lastmod>
