@@ -89,7 +89,7 @@
       background: var(--gold-dark);
     }
 
-    /* ---------- Header / Navbar ---------- */
+    /* ---------- Header / Navbar (SAMA DENGAN HALAMAN LAIN) ---------- */
     #header {
       background:
         linear-gradient(135deg, rgba(26, 22, 20, 0.72) 0%, rgba(42, 36, 32, 0.55) 100%),
@@ -145,11 +145,21 @@
     #header .mobile-nav-toggle {
       color: #FFFFFF;
       font-size: 28px;
+      cursor: pointer;
+      display: none;
+      /* Default: hidden on desktop */
     }
 
-    /* ---------- Mobile Navigation ---------- */
+    /* ---------- Mobile Navigation Fix (SAMA DENGAN HALAMAN LAIN) ---------- */
     @media (max-width: 1199px) {
+      /* Tampilkan toggle button di mobile */
+      #header .mobile-nav-toggle {
+        display: block;
+      }
+
+      /* Sembunyikan menu ul secara default di mobile */
       #header .navmenu ul {
+        display: none !important;
         background:
           linear-gradient(135deg, rgba(26, 22, 20, 0.95) 0%, rgba(42, 36, 32, 0.92) 100%),
           url('assets/img/index/Background.webp') center center / cover no-repeat !important;
@@ -162,6 +172,9 @@
         left: 0 !important;
         right: 0 !important;
         inset: 70px 15px 20px 15px !important;
+        position: fixed !important;
+        z-index: 9998 !important;
+        overflow-y: auto !important;
       }
 
       #header .navmenu ul li {
@@ -187,12 +200,7 @@
         display: none !important;
       }
 
-      .mobile-nav-active #header .navmenu ul {
-        display: block !important;
-      }
-    }
-
-    @media (max-width: 1199px) {
+      /* Saat menu aktif (dibuka) */
       .mobile-nav-active #header .navmenu ul {
         display: block !important;
         position: fixed !important;
@@ -329,7 +337,7 @@
       color: var(--gold);
     }
 
-    /* ---------- Detail Produk - UKURAN BESAR & KONSISTEN ---------- */
+    /* ---------- Detail Produk ---------- */
     .detail-produk {
       padding: 60px 0 80px;
     }
@@ -488,7 +496,7 @@
       text-decoration: none;
     }
 
-    /* ---------- Spesifikasi - UKURAN BESAR ---------- */
+    /* ---------- Spesifikasi ---------- */
     .spesifikasi-section {
       padding: 60px 0 80px;
       background: var(--cream);
@@ -532,7 +540,7 @@
       margin: 0;
     }
 
-    /* ---------- Section Title (sama dengan produk) ---------- */
+    /* ---------- Section Title ---------- */
     .section-title {
       padding-bottom: 50px;
       position: relative;
@@ -588,7 +596,7 @@
       background-clip: text;
     }
 
-    /* ---------- Footer ---------- */
+    /* ---------- Footer (SAMA DENGAN HALAMAN LAIN) ---------- */
     .footer {
       background: linear-gradient(135deg, #1a1614 0%, #2A2420 100%);
       color: rgba(255, 255, 255, 0.7);
@@ -652,6 +660,7 @@
       font-size: 15px;
       font-family: var(--font-body);
       text-align: left;
+      text-decoration: none;
     }
 
     .footer .footer-links ul a:hover {
@@ -724,63 +733,26 @@
 
     /* ---------- Footer Responsive ---------- */
     @media (max-width: 768px) {
-      .footer .footer-about {
-        text-align: center;
-      }
-      .footer .footer-about p {
-        text-align: center;
-      }
-      .footer .footer-links ul {
-        text-align: center;
-      }
-      .footer .footer-links ul a {
-        text-align: center;
-        display: block;
-      }
-      .footer .social-links {
-        justify-content: center;
-      }
-      .footer .footer-contact {
-        text-align: center;
-        margin-top: 20px;
-      }
-      .footer .footer-contact p {
-        text-align: center;
-      }
-      .footer h4 {
-        text-align: center;
-      }
+      .footer .footer-about { text-align: center; }
+      .footer .footer-about p { text-align: center; }
+      .footer .footer-links ul { text-align: center; }
+      .footer .footer-links ul a { text-align: center; display: block; }
+      .footer .social-links { justify-content: center; }
+      .footer .footer-contact { text-align: center; margin-top: 20px; }
+      .footer .footer-contact p { text-align: center; }
+      .footer h4 { text-align: center; }
     }
 
     @media (max-width: 576px) {
-      .footer .sitename {
-        font-size: 22px;
-      }
-      .footer .footer-about {
-        text-align: center;
-      }
-      .footer .footer-about p {
-        text-align: center;
-      }
-      .footer .footer-links ul {
-        text-align: center;
-      }
-      .footer .footer-links ul a {
-        text-align: center;
-        display: block;
-      }
-      .footer .social-links {
-        justify-content: center;
-      }
-      .footer .footer-contact {
-        text-align: center;
-      }
-      .footer .footer-contact p {
-        text-align: center;
-      }
-      .footer h4 {
-        text-align: center;
-      }
+      .footer .sitename { font-size: 22px; }
+      .footer .footer-about { text-align: center; }
+      .footer .footer-about p { text-align: center; }
+      .footer .footer-links ul { text-align: center; }
+      .footer .footer-links ul a { text-align: center; display: block; }
+      .footer .social-links { justify-content: center; }
+      .footer .footer-contact { text-align: center; }
+      .footer .footer-contact p { text-align: center; }
+      .footer h4 { text-align: center; }
     }
 
     /* ---------- Floating WhatsApp ---------- */
@@ -881,24 +853,10 @@
       .detail-produk .product-info .product-price { font-size: 28px; }
       .detail-produk .product-info .product-description { font-size: 16px; }
       .detail-produk .product-info .product-features-detail span { font-size: 14px; padding: 8px 16px; }
-      .detail-produk .product-info .product-actions-detail {
-        flex-direction: column;
-      }
-      .detail-produk .product-info .btn-wa-order-detail {
-        width: 100%;
-        justify-content: center;
-        padding: 16px 24px;
-        font-size: 16px;
-      }
-      .detail-produk .product-info .btn-back {
-        width: 100%;
-        justify-content: center;
-        padding: 16px 24px;
-        font-size: 15px;
-      }
-      .spesifikasi-section .spesifikasi-item {
-        padding: 25px;
-      }
+      .detail-produk .product-info .product-actions-detail { flex-direction: column; }
+      .detail-produk .product-info .btn-wa-order-detail { width: 100%; justify-content: center; padding: 16px 24px; font-size: 16px; }
+      .detail-produk .product-info .btn-back { width: 100%; justify-content: center; padding: 16px 24px; font-size: 15px; }
+      .spesifikasi-section .spesifikasi-item { padding: 25px; }
       .spesifikasi-section .spesifikasi-item h4 { font-size: 20px; }
       .spesifikasi-section .spesifikasi-item p { font-size: 15px; }
       .section-title p { font-size: 28px; }
@@ -1103,8 +1061,8 @@
       </div>
     </div>
 
-    <div class="container copyright text-center mt-4">
-      <p>© <span>2026</span> <strong class="px-1 sitename">GHampers</strong> <span>All Rights Reserved</span></p>
+    <div class="container copyright text-center mt-4" style="text-align: center !important;">
+      <p style="text-align: center !important; margin: 0 auto;">© <span>2026</span> <strong class="px-1 sitename">GHampers</strong> <span>All Rights Reserved</span></p>
     </div>
 
   </footer>
