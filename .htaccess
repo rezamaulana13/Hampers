@@ -1,0 +1,37 @@
+# ========================================================
+# URL Rewriting - SEO Friendly URLs
+# ========================================================
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Hampers Lebaran
+  RewriteRule ^hampers-lebaran$ produk.html#lebaran [L,NC]
+  RewriteRule ^hampers-lebaran-custom$ produk.html#lebaran [L,NC]
+
+  # Hampers Natal
+  RewriteRule ^hampers-natal$ produk.html#natal [L,NC]
+  RewriteRule ^hampers-natal-custom$ produk.html#natal [L,NC]
+
+  # Hampers Tahun Baru
+  RewriteRule ^hampers-tahun-baru$ produk.html#tahunbaru [L,NC]
+  RewriteRule ^hampers-tahun-baru-custom$ produk.html#tahunbaru [L,NC]
+
+  # Souvenir & Merchandise
+  RewriteRule ^souvenir-kantor$ produk.html#souvenir [L,NC]
+  RewriteRule ^souvenir-custom$ produk.html#souvenir [L,NC]
+
+  # Corporate Gift
+  RewriteRule ^corporate-gift$ produk.html#corporate [L,NC]
+  RewriteRule ^corporate-gift-custom$ produk.html#corporate [L,NC]
+
+  # Blog
+  RewriteRule ^blog/ide-hampers-lebaran$ blog-detail-inspirasi-hampers-lebaran.html [L,NC]
+  RewriteRule ^blog/tips-memilih-hampers-klien$ blog-detail-5-tips-memilih-hampers.html [L,NC]
+  RewriteRule ^blog/corporate-gift-anti-mainstream$ blog-detail-ide-corporate-gift-anti-mainstream.html [L,NC]
+  RewriteRule ^blog/panduan-souvenir-kantor$ blog-detail-panduan-memilih-souvenir-kantor.html [L,NC]
+  RewriteRule ^blog/isi-seminar-kit$ blog-detail-isi-seminar-kit-wajib.html [L,NC]
+  RewriteRule ^blog/custom-packaging-penting$ blog-detail-custom-packaging-penting.html [L,NC]
+  RewriteRule ^blog/menghitung-budget-hampers$ blog-detail-menghitung-budget-hampers.html [L,NC]
+  RewriteRule ^blog/tips-memilih-hampers-natal$ blog-detail-tips-memilih-hampers-natal.html [L,NC]
+  RewriteRule ^blog/ide-gift-tahun-baru$ blog-detail-ide-gift-tahun-baru.html [L,NC]
+</IfModule>
