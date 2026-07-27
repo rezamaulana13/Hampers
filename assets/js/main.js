@@ -110,7 +110,9 @@
   });
 
   /**
-   * Init isotope layout and filters
+   * ============================================================
+   * INIT ISOTOPE LAYOUT AND FILTERS - FIXED FOR GALLERY SHAKE
+   * ============================================================
    */
   document.querySelectorAll('.isotope-layout').forEach(function(isotopeItem) {
     let layout = isotopeItem.getAttribute('data-layout') ?? 'masonry';
@@ -118,22 +120,53 @@
     let sort = isotopeItem.getAttribute('data-sort') ?? 'original-order';
 
     let initIsotope;
-    imagesLoaded(isotopeItem.querySelector('.isotope-container'), function() {
-      initIsotope = new Isotope(isotopeItem.querySelector('.isotope-container'), {
+    let container = isotopeItem.querySelector('.isotope-container');
+    
+    // Gunakan imagesLoaded untuk memastikan semua gambar sudah dimuat
+    imagesLoaded(container, function() {
+      initIsotope = new Isotope(container, {
         itemSelector: '.isotope-item',
         layoutMode: layout,
         filter: filter,
-        sortBy: sort
+        sortBy: sort,
+        // ===== INI YANG MEMPERBAIKI =====
+        transitionDuration: '0.5s',
+        hiddenStyle: {
+          opacity: 0,
+          transform: 'scale(0.85)'
+        },
+        visibleStyle: {
+          opacity: 1,
+          transform: 'scale(1)'
+        }
       });
+
+      // ===== UPDATE COUNTER AWAL =====
+      updateCounter(initIsotope);
     });
 
+    // Event listener untuk setiap filter
     isotopeItem.querySelectorAll('.isotope-filters li').forEach(function(filters) {
       filters.addEventListener('click', function() {
-        isotopeItem.querySelector('.isotope-filters .filter-active').classList.remove('filter-active');
+        // Hapus class active dari semua filter
+        isotopeItem.querySelector('.isotope-filters .filter-active')?.classList.remove('filter-active');
+        // Tambahkan class active ke filter yang diklik
         this.classList.add('filter-active');
+        
+        // Ambil nilai filter
+        let filterValue = this.getAttribute('data-filter');
+        
+        // Jalankan filter dengan animasi smooth
         initIsotope.arrange({
-          filter: this.getAttribute('data-filter')
+          filter: filterValue
         });
+        
+        // ===== UPDATE COUNTER SETELAH FILTER =====
+        setTimeout(function() {
+          updateCounter(initIsotope);
+        }, 300);
+        
+        // Re-init AOS untuk animasi baru
         if (typeof aosInit === 'function') {
           aosInit();
         }
@@ -141,6 +174,19 @@
     });
 
   });
+
+  /**
+   * ============================================================
+   * FUNGSI UPDATE COUNTER
+   * ============================================================
+   */
+  function updateCounter(isoInstance) {
+    let counter = document.getElementById('totalItems');
+    if (counter && isoInstance) {
+      let visibleItems = isoInstance.filteredItems.length;
+      counter.textContent = visibleItems;
+    }
+  }
 
   /**
    * Init swiper sliders
